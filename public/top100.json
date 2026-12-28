@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:18:47.082206",
+  "generated_at": "2026-12-28T09:13:50.439426",
   "total_papers": 100,
   "categories": {
     "bone_regeneration": {
@@ -133,1475 +133,39 @@
   },
   "papers": [
     {
-      "id": "20207980",
-      "pmid": "20207980",
-      "title": "Effects of bone marrow mesenchymal stem cell transplantation on light-damaged retina.",
+      "id": "21252473",
+      "pmid": "21252473",
+      "title": "Sox9 expression during fracture repair.",
       "authors": [
-        "Zhang Y",
-        "Wang W"
+        "Shintaku Y",
+        "Murakami T",
+        "Yanagita T",
+        "Kawanabe N",
+        "Fukunaga T"
       ],
-      "journal": "Investigative ophthalmology & visual science",
-      "year": "2010",
-      "citations": 498,
-      "doi": "10.1167/iovs.08-3314",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 20,
-        "diameter": 75.78978401105348,
-        "stem_height": 92,
-        "scale": 2.0
-      },
-      "position": {
-        "x": 30.02,
-        "y": 0,
-        "z": 0.01
-      },
-      "rotation": {
-        "x": 0,
-        "y": 29.64662263530297,
-        "z": 0
-      }
-    },
-    {
-      "id": "31557368",
-      "pmid": "31557368",
-      "title": "MicroRNA-130a controls bone marrow mesenchymal stem cell differentiation towards the osteoblastic and adipogenic fate.",
-      "authors": [
-        "Lin Z",
-        "He H",
-        "Wang M",
-        "Liang J"
-      ],
-      "journal": "Cell proliferation",
-      "year": "2019",
-      "citations": 478,
-      "doi": "10.1111/cpr.12688",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 20,
-        "diameter": 74.65802777268863,
-        "stem_height": 89,
-        "scale": 2.0
-      },
-      "position": {
-        "x": 29.15,
-        "y": 0,
-        "z": -2.33
-      },
-      "rotation": {
-        "x": 0,
-        "y": 248.23564706038326,
-        "z": 0
-      }
-    },
-    {
-      "id": "25301495",
-      "pmid": "25301495",
-      "title": "GDNF and NT-3 induce progenitor bone mesenchymal stem cell differentiation into neurons in fetal gut culture medium.",
-      "authors": [
-        "Zhu T",
-        "Yu D",
-        "Feng J",
-        "Wu X",
-        "Xiang L"
-      ],
-      "journal": "Cellular and molecular neurobiology",
-      "year": "2015",
-      "citations": 392,
-      "doi": "10.1007/s10571-014-0120-3",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 20,
-        "diameter": 69.49747468305833,
-        "stem_height": 79,
-        "scale": 2.0
-      },
-      "position": {
-        "x": 36.93,
-        "y": 0,
-        "z": 5.63
-      },
-      "rotation": {
-        "x": 0,
-        "y": 154.80828009787965,
-        "z": 0
-      }
-    },
-    {
-      "id": "29736392",
-      "pmid": "29736392",
-      "title": "Quercetin Stimulates Bone Marrow Mesenchymal Stem Cell Differentiation through an Estrogen Receptor-Mediated Pathway.",
-      "authors": [
-        "Pang XG",
-        "Cong Y",
-        "Bao NR",
-        "Li YG",
-        "Zhao JN"
-      ],
-      "journal": "BioMed research international",
-      "year": "2018",
-      "citations": 244,
-      "doi": "10.1155/2018/4178021",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 16,
-        "diameter": 59.05124837953327,
-        "stem_height": 60,
-        "scale": 1.576
-      },
-      "position": {
-        "x": 34.73,
-        "y": 0,
-        "z": -2.32
-      },
-      "rotation": {
-        "x": 0,
-        "y": 305.78685265007095,
-        "z": 0
-      }
-    },
-    {
-      "id": "29329642",
-      "pmid": "29329642",
-      "title": "Mesenchymal stem cell-macrophage crosstalk and bone healing.",
-      "authors": [
-        "Pajarinen J",
-        "Lin T",
-        "Gibon E",
-        "Kohno Y",
-        "Maruyama M"
-      ],
-      "journal": "Biomaterials",
-      "year": "2019",
-      "citations": 153,
-      "doi": "10.1016/j.biomaterials.2017.12.025",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 10,
-        "diameter": 50.92329219213245,
-        "stem_height": 49,
-        "scale": 1.212
-      },
-      "position": {
-        "x": 26.16,
-        "y": 0,
-        "z": 5.48
-      },
-      "rotation": {
-        "x": 0,
-        "y": 104.95981290055579,
-        "z": 0
-      }
-    },
-    {
-      "id": "28505619",
-      "pmid": "28505619",
-      "title": "Bone Marrow Mesenchymal Stem Cell Transplantation Increases GAP-43 Expression via ERK1/2 and PI3K/Akt Pathways in Intracerebral Hemorrhage.",
-      "authors": [
-        "Cui J",
-        "Cui C",
-        "Cui Y",
-        "Li R",
-        "Sheng H"
-      ],
-      "journal": "Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology",
-      "year": "2017",
-      "citations": 147,
-      "doi": "10.1159/000477122",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 9,
-        "diameter": 50.31088913245535,
-        "stem_height": 48,
-        "scale": 1.188
-      },
-      "position": {
-        "x": 28.97,
-        "y": 0,
-        "z": 2.17
-      },
-      "rotation": {
-        "x": 0,
-        "y": 11.094576179504006,
-        "z": 0
-      }
-    },
-    {
-      "id": "33632317",
-      "pmid": "33632317",
-      "title": "Melatonin promotes bone marrow mesenchymal stem cell osteogenic differentiation and prevents osteoporosis development through modulating circ_0003865 that sponges miR-3653-3p.",
-      "authors": [
-        "Wang X",
-        "Chen T",
-        "Deng Z",
-        "Gao W",
-        "Liang T"
-      ],
-      "journal": "Stem cell research & therapy",
-      "year": "2021",
-      "citations": 139,
-      "doi": "10.1186/s13287-021-02224-w",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 9,
-        "diameter": 49.47456530637899,
-        "stem_height": 47,
-        "scale": 1.1560000000000001
-      },
-      "position": {
-        "x": 28.38,
-        "y": 0,
-        "z": -4.49
-      },
-      "rotation": {
-        "x": 0,
-        "y": 13.293764162954949,
-        "z": 0
-      }
-    },
-    {
-      "id": "29098765",
-      "pmid": "29098765",
-      "title": "Enhancing bone regeneration by combining mesenchymal stem cell sheets with β-TCP/COL-I scaffolds.",
-      "authors": [
-        "Lin J",
-        "Shao J",
-        "Juan L",
-        "Yu W",
-        "Song X"
-      ],
-      "journal": "Journal of biomedical materials research. Part B, Applied biomaterials",
-      "year": "2018",
-      "citations": 92,
-      "doi": "10.1002/jbm.b.34003",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 6,
-        "diameter": 43.9791576165636,
-        "stem_height": 41,
-        "scale": 0.968
-      },
-      "position": {
-        "x": 34.64,
-        "y": 0,
-        "z": 3.14
-      },
-      "rotation": {
-        "x": 0,
-        "y": 166.5168499818854,
-        "z": 0
-      }
-    },
-    {
-      "id": "33884524",
-      "pmid": "33884524",
-      "title": "LLLI promotes BMSC proliferation through circRNA_0001052/miR-124-3p.",
-      "authors": [
-        "Liu N",
-        "Lu W",
-        "Qu X",
-        "Zhu C"
-      ],
-      "journal": "Lasers in medical science",
-      "year": "2022",
-      "citations": 67,
-      "doi": "10.1007/s10103-021-03322-0",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 40.46338192968113,
-        "stem_height": 38,
-        "scale": 0.868
-      },
-      "position": {
-        "x": 35.58,
-        "y": 0,
-        "z": 5.22
-      },
-      "rotation": {
-        "x": 0,
-        "y": 150.15126116228078,
-        "z": 0
-      }
-    },
-    {
-      "id": "32682951",
-      "pmid": "32682951",
-      "title": "Bone marrow mesenchymal stem cell-derived exosomal miR-206 inhibits osteosarcoma progression by targeting TRA2B.",
-      "authors": [
-        "Zhang H",
-        "Wang J",
-        "Ren T",
-        "Huang Y",
-        "Liang X"
-      ],
-      "journal": "Cancer letters",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1016/j.canlet.2020.07.008",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": 36.62,
-        "y": 0,
-        "z": -6.01
-      },
-      "rotation": {
-        "x": 0,
-        "y": 325.28718385269474,
-        "z": 0
-      }
-    },
-    {
-      "id": "33741350",
-      "pmid": "33741350",
-      "title": "Bone marrow mesenchymal stem cell-derived exosomes attenuate cerebral ischemia-reperfusion injury-induced neuroinflammation and pyroptosis by modulating microglia M1/M2 phenotypes.",
-      "authors": [
-        "Liu X",
-        "Zhang M",
-        "Liu H",
-        "Zhu R",
-        "He H"
-      ],
-      "journal": "Experimental neurology",
-      "year": "2021",
-      "citations": 30,
-      "doi": "10.1016/j.expneurol.2021.113700",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": 26.47,
-        "y": 0,
-        "z": 4.19
-      },
-      "rotation": {
-        "x": 0,
-        "y": 353.93590502233906,
-        "z": 0
-      }
-    },
-    {
-      "id": "32962564",
-      "pmid": "32962564",
-      "title": "Bone Marrow Mesenchymal Stem Cell-Derived Small Extracellular Vesicles Promote Periodontal Regeneration.",
-      "authors": [
-        "Liu L",
-        "Guo S",
-        "Shi W",
-        "Liu Q",
-        "Huo F"
-      ],
-      "journal": "Tissue engineering. Part A",
-      "year": "2021",
-      "citations": 30,
-      "doi": "10.1089/ten.TEA.2020.0141",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": 29.84,
-        "y": 0,
-        "z": -5.75
-      },
-      "rotation": {
-        "x": 0,
-        "y": 54.8139810399943,
-        "z": 0
-      }
-    },
-    {
-      "id": "25045062",
-      "pmid": "25045062",
-      "title": "Preparation and characterization of bone marrow mesenchymal stem cell-derived extracellular matrix scaffolds.",
-      "authors": [
-        "Xu Y",
-        "Xu GY",
-        "Tang C",
-        "Wei B",
-        "Pei X"
-      ],
-      "journal": "Journal of biomedical materials research. Part B, Applied biomaterials",
-      "year": "2015",
-      "citations": 26,
-      "doi": "10.1002/jbm.b.33231",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 32.74754878398196,
-        "stem_height": 33,
-        "scale": 0.704
-      },
-      "position": {
-        "x": 24.73,
-        "y": 0,
-        "z": 4.1
-      },
-      "rotation": {
-        "x": 0,
-        "y": 188.8128699538783,
-        "z": 0
-      }
-    },
-    {
-      "id": "28025714",
-      "pmid": "28025714",
-      "title": "Bone marrow mesenchymal stem cell transplantation improves radiation-induced heart injury through DNA damage repair in rat model.",
-      "authors": [
-        "Gao S",
-        "Zhao Z",
-        "Wu R",
-        "Zeng Y",
-        "Zhang Z"
-      ],
-      "journal": "Radiation and environmental biophysics",
-      "year": "2017",
-      "citations": 22,
-      "doi": "10.1007/s00411-016-0675-0",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 31.726039399558573,
-        "stem_height": 32,
-        "scale": 0.688
-      },
-      "position": {
-        "x": 33.99,
-        "y": 0,
-        "z": 12.58
-      },
-      "rotation": {
-        "x": 0,
-        "y": 319.5342539938606,
-        "z": 0
-      }
-    },
-    {
-      "id": "36517907",
-      "pmid": "36517907",
-      "title": "circ-Iqsec1 induces bone marrow-derived mesenchymal stem cell (BMSC) osteogenic differentiation through the miR-187-3p/Satb2 signaling pathway.",
-      "authors": [
-        "Fan L",
-        "Yang K",
-        "Yu R",
-        "Hui H",
-        "Wu W"
-      ],
-      "journal": "Arthritis research & therapy",
-      "year": "2022",
-      "citations": 20,
-      "doi": "10.1186/s13075-022-02964-x",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 31.18033988749895,
-        "stem_height": 32,
-        "scale": 0.6799999999999999
-      },
-      "position": {
-        "x": 20.76,
-        "y": 0,
-        "z": 11.81
-      },
-      "rotation": {
-        "x": 0,
-        "y": 112.78912687947191,
-        "z": 0
-      }
-    },
-    {
-      "id": "19900832",
-      "pmid": "19900832",
-      "title": "BMP-6 and mesenchymal stem cell differentiation.",
-      "authors": [
-        "Vukicevic S",
-        "Grgurevic L"
-      ],
-      "journal": "Cytokine & growth factor reviews",
-      "year": "2009",
-      "citations": 20,
-      "doi": "10.1016/j.cytogfr.2009.10.020",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 31.18033988749895,
-        "stem_height": 32,
-        "scale": 0.6799999999999999
-      },
-      "position": {
-        "x": 37.7,
-        "y": 0,
-        "z": 12.05
-      },
-      "rotation": {
-        "x": 0,
-        "y": 356.806684057804,
-        "z": 0
-      }
-    },
-    {
-      "id": "35680812",
-      "pmid": "35680812",
-      "title": "[Effect and Mechanism of Cxcr4 Gene-Modified BMSC-Derived Exosomes on Aplastic Anemia].",
-      "authors": [
-        "Kang HY",
-        "Liu J",
-        "Chen Z",
-        "Tong CQ",
-        "Ji HS"
-      ],
-      "journal": "Zhongguo shi yan xue ye xue za zhi",
-      "year": "2022",
-      "citations": 20,
-      "doi": "10.19746/j.cnki.issn.1009-2137.2022.03.026",
-      "abstract": "",
-      "category": "stem_cells",
-      "category_name": "干细胞研究",
-      "flower_type": "lotus",
-      "flower_color": "#F9A8D4",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 31.18033988749895,
-        "stem_height": 32,
-        "scale": 0.6799999999999999
-      },
-      "position": {
-        "x": 33.09,
-        "y": 0,
-        "z": 3.29
-      },
-      "rotation": {
-        "x": 0,
-        "y": 26.803642856481538,
-        "z": 0
-      }
-    },
-    {
-      "id": "30335899",
-      "pmid": "30335899",
-      "title": "Effects of inflammatory cytokines on bone/cartilage repair.",
-      "authors": [
-        "Zhang T",
-        "Yao Y"
-      ],
-      "journal": "Journal of cellular biochemistry",
-      "year": "2019",
-      "citations": 452,
-      "doi": "10.1002/jcb.27953",
-      "abstract": "",
-      "category": "cartilage",
-      "category_name": "关节软骨研究",
-      "flower_type": "tulip",
-      "flower_color": "#C084FC",
-      "flower_props": {
-        "petal_count": 20,
-        "diameter": 73.15072906367325,
-        "stem_height": 86,
-        "scale": 2.0
-      },
-      "position": {
-        "x": 31.45,
-        "y": 0,
-        "z": 23.61
-      },
-      "rotation": {
-        "x": 0,
-        "y": 68.2999615431011,
-        "z": 0
-      }
-    },
-    {
-      "id": "31034380",
-      "pmid": "31034380",
-      "title": "Osteoarthritis.",
-      "authors": [
-        "Hunter DJ",
-        "Bierma-Zeinstra S"
-      ],
-      "journal": "Lancet (London, England)",
-      "year": "2019",
-      "citations": 157,
-      "doi": "10.1016/S0140-6736(19)30417-9",
-      "abstract": "",
-      "category": "cartilage",
-      "category_name": "关节软骨研究",
-      "flower_type": "tulip",
-      "flower_color": "#C084FC",
-      "flower_props": {
-        "petal_count": 10,
-        "diameter": 51.324910215354166,
-        "stem_height": 49,
-        "scale": 1.228
-      },
-      "position": {
-        "x": 13.62,
-        "y": 0,
-        "z": 22.78
-      },
-      "rotation": {
-        "x": 0,
-        "y": 129.73197751011855,
-        "z": 0
-      }
-    },
-    {
-      "id": "32650828",
-      "pmid": "32650828",
-      "title": "Bone marrow mesenchymal stem cell-derived exosomes protect cartilage damage and relieve knee osteoarthritis pain in a rat model of osteoarthritis.",
-      "authors": [
-        "He L",
-        "He T",
-        "Xing J",
-        "Zhou Q",
-        "Fan L"
-      ],
-      "journal": "Stem cell research & therapy",
-      "year": "2020",
-      "citations": 73,
-      "doi": "10.1186/s13287-020-01781-w",
-      "abstract": "",
-      "category": "cartilage",
-      "category_name": "关节软骨研究",
-      "flower_type": "tulip",
-      "flower_color": "#C084FC",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 41.36000936329383,
-        "stem_height": 39,
-        "scale": 0.8919999999999999
-      },
-      "position": {
-        "x": 20.84,
-        "y": 0,
-        "z": 25.38
-      },
-      "rotation": {
-        "x": 0,
-        "y": 101.2297964389387,
-        "z": 0
-      }
-    },
-    {
-      "id": "30949840",
-      "pmid": "30949840",
-      "title": "A Second Career for Chondrocytes-Transformation into Osteoblasts.",
-      "authors": [
-        "Wolff LI",
-        "Hartmann C"
-      ],
-      "journal": "Current osteoporosis reports",
-      "year": "2019",
-      "citations": 69,
-      "doi": "10.1007/s11914-019-00511-3",
-      "abstract": "",
-      "category": "cartilage",
-      "category_name": "关节软骨研究",
-      "flower_type": "tulip",
-      "flower_color": "#C084FC",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 40.76655965729519,
-        "stem_height": 38,
-        "scale": 0.876
-      },
-      "position": {
-        "x": 19.14,
-        "y": 0,
-        "z": 23.75
-      },
-      "rotation": {
-        "x": 0,
-        "y": 225.12569083437953,
-        "z": 0
-      }
-    },
-    {
-      "id": "32693649",
-      "pmid": "32693649",
-      "title": "MicroRNA-29b Promotes Subchondral Bone Loss in TMJ Osteoarthritis.",
-      "authors": [
-        "Sun JL",
-        "Yan JF",
-        "Yu SB",
-        "Zhao J",
-        "Lin QQ"
-      ],
-      "journal": "Journal of dental research",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1177/0022034520937617",
-      "abstract": "",
-      "category": "cartilage",
-      "category_name": "关节软骨研究",
-      "flower_type": "tulip",
-      "flower_color": "#C084FC",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": 20.79,
-        "y": 0,
-        "z": 19.1
-      },
-      "rotation": {
-        "x": 0,
-        "y": 64.11277739881112,
-        "z": 0
-      }
-    },
-    {
-      "id": "7489417",
-      "pmid": "7489417",
-      "title": "Bone tissue engineering.",
-      "authors": [
-        "Crane GM",
-        "Ishaug SL",
-        "Mikos AG"
-      ],
-      "journal": "Nature medicine",
-      "year": "1995",
-      "citations": 286,
-      "doi": "",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 19,
-        "diameter": 62.27883631321941,
-        "stem_height": 65,
-        "scale": 1.7439999999999998
-      },
-      "position": {
-        "x": -13.16,
-        "y": 0,
-        "z": 20.24
-      },
-      "rotation": {
-        "x": 0,
-        "y": 310.20183342319245,
-        "z": 0
-      }
-    },
-    {
-      "id": "18094496",
-      "pmid": "18094496",
-      "title": "Bone tissue engineering.",
-      "authors": [
-        "Healy KE",
-        "Guldberg RE"
-      ],
-      "journal": "Journal of musculoskeletal & neuronal interactions",
-      "year": "2007",
-      "citations": 152,
-      "doi": "",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 10,
-        "diameter": 50.82207001484488,
-        "stem_height": 49,
-        "scale": 1.208
-      },
-      "position": {
-        "x": -3.24,
-        "y": 0,
-        "z": 29.62
-      },
-      "rotation": {
-        "x": 0,
-        "y": 134.5093244122637,
-        "z": 0
-      }
-    },
-    {
-      "id": "28725934",
-      "pmid": "28725934",
-      "title": "[Scaffold-based Bone Tissue Engineering].",
-      "authors": [
-        "Holzapfel BM",
-        "Rudert M",
-        "Hutmacher DW"
-      ],
-      "journal": "Der Orthopade",
-      "year": "2017",
-      "citations": 148,
-      "doi": "10.1007/s00132-017-3444-0",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 9,
-        "diameter": 50.4138126514911,
-        "stem_height": 48,
-        "scale": 1.192
-      },
-      "position": {
-        "x": -2.03,
-        "y": 0,
-        "z": 26.12
-      },
-      "rotation": {
-        "x": 0,
-        "y": 155.74748257045962,
-        "z": 0
-      }
-    },
-    {
-      "id": "25136553",
-      "pmid": "25136553",
-      "title": "Bone tissue engineering and regeneration.",
-      "authors": [
-        "Levi B",
-        "Péault B",
-        "James AW"
-      ],
-      "journal": "BioMed research international",
-      "year": "2014",
-      "citations": 148,
-      "doi": "10.1155/2014/137529",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 9,
-        "diameter": 50.4138126514911,
-        "stem_height": 48,
-        "scale": 1.192
-      },
-      "position": {
-        "x": 1.07,
-        "y": 0,
-        "z": 38.64
-      },
-      "rotation": {
-        "x": 0,
-        "y": 53.87331864497219,
-        "z": 0
-      }
-    },
-    {
-      "id": "29095664",
-      "pmid": "29095664",
-      "title": "Graphene based scaffolds on bone tissue engineering.",
-      "authors": [
-        "Shadjou N",
-        "Hasanzadeh M",
-        "Khalilzadeh B"
-      ],
-      "journal": "Bioengineered",
-      "year": "2018",
-      "citations": 135,
-      "doi": "10.1080/21655979.2017.1373539",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 9,
-        "diameter": 49.047375096555626,
-        "stem_height": 46,
-        "scale": 1.1400000000000001
-      },
-      "position": {
-        "x": -12.11,
-        "y": 0,
-        "z": 29.09
-      },
-      "rotation": {
-        "x": 0,
-        "y": 106.71762717719534,
-        "z": 0
-      }
-    },
-    {
-      "id": "34117836",
-      "pmid": "34117836",
-      "title": "Silk Biomaterials for Bone Tissue Engineering.",
-      "authors": [
-        "Ding Z",
-        "Cheng W",
-        "Mia MS",
-        "Lu Q"
-      ],
-      "journal": "Macromolecular bioscience",
-      "year": "2021",
-      "citations": 104,
-      "doi": "10.1002/mabi.202100153",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 6,
-        "diameter": 45.495097567963924,
-        "stem_height": 43,
-        "scale": 1.016
-      },
-      "position": {
-        "x": -6.39,
-        "y": 0,
-        "z": 30.92
-      },
-      "rotation": {
-        "x": 0,
-        "y": 161.97122202575625,
-        "z": 0
-      }
-    },
-    {
-      "id": "25525594",
-      "pmid": "25525594",
-      "title": "Bone tissue engineering for dentistry and orthopaedics.",
-      "authors": [
-        "Xiao Y"
-      ],
-      "journal": "BioMed research international",
-      "year": "2014",
-      "citations": 82,
-      "doi": "10.1155/2014/241067",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 42.63846284534354,
-        "stem_height": 40,
-        "scale": 0.9279999999999999
-      },
-      "position": {
-        "x": -17.24,
-        "y": 0,
-        "z": 37.56
-      },
-      "rotation": {
-        "x": 0,
-        "y": 297.3696302055097,
-        "z": 0
-      }
-    },
-    {
-      "id": "26942191",
-      "pmid": "26942191",
-      "title": "Bioactive Materials for Bone Tissue Engineering.",
-      "authors": [
-        "Rau JV",
-        "Antoniac I",
-        "Cama G",
-        "Komlev VS",
-        "Ravaglioli A"
-      ],
-      "journal": "BioMed research international",
-      "year": "2016",
-      "citations": 51,
-      "doi": "10.1155/2016/3741428",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 37.85357107135712,
-        "stem_height": 36,
-        "scale": 0.8039999999999999
-      },
-      "position": {
-        "x": -6.07,
-        "y": 0,
-        "z": 30.67
-      },
-      "rotation": {
-        "x": 0,
-        "y": 358.62650710878125,
-        "z": 0
-      }
-    },
-    {
-      "id": "30157141",
-      "pmid": "30157141",
-      "title": "Chitosan as a Bone Scaffold Biomaterial.",
-      "authors": [
-        "Kozusko SD",
-        "Riccio C",
-        "Goulart M",
-        "Bumgardner J",
-        "Jing XL"
-      ],
-      "journal": "The Journal of craniofacial surgery",
-      "year": "2018",
-      "citations": 42,
-      "doi": "10.1097/SCS.0000000000004909",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 36.20185174601965,
-        "stem_height": 35,
-        "scale": 0.768
-      },
-      "position": {
-        "x": -20.0,
-        "y": 0,
-        "z": 25.9
-      },
-      "rotation": {
-        "x": 0,
-        "y": 96.27406756986596,
-        "z": 0
-      }
-    },
-    {
-      "id": "28540292",
-      "pmid": "28540292",
-      "title": "Bone Tissue Engineering: Scaffolds with Osteoinductivity for Bone Regeneration.",
-      "authors": [
-        "Liu S",
-        "Hu C",
-        "Ren Z"
-      ],
-      "journal": "BioMed research international",
-      "year": "2017",
-      "citations": 34,
-      "doi": "10.1155/2017/1038476",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 34.57737973711325,
-        "stem_height": 34,
-        "scale": 0.736
-      },
-      "position": {
-        "x": -8.3,
-        "y": 0,
-        "z": 29.25
-      },
-      "rotation": {
-        "x": 0,
-        "y": 50.90058895427491,
-        "z": 0
-      }
-    },
-    {
-      "id": "32810650",
-      "pmid": "32810650",
-      "title": "Electrical stimulation and piezoelectric biomaterials for bone tissue engineering applications.",
-      "authors": [
-        "Khare D",
-        "Basu B",
-        "Dubey AK"
-      ],
-      "journal": "Biomaterials",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1016/j.biomaterials.2020.120280",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": -5.13,
-        "y": 0,
-        "z": 39.18
-      },
-      "rotation": {
-        "x": 0,
-        "y": 135.67242509385653,
-        "z": 0
-      }
-    },
-    {
-      "id": "31544576",
-      "pmid": "31544576",
-      "title": "An introduction to bone tissue engineering.",
-      "authors": [
-        "Perić Kačarević Ž",
-        "Rider P",
-        "Alkildani S",
-        "Retnasingh S",
-        "Pejakić M"
-      ],
-      "journal": "The International journal of artificial organs",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1177/0391398819876286",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": -4.87,
-        "y": 0,
-        "z": 34.18
-      },
-      "rotation": {
-        "x": 0,
-        "y": 288.7774757998608,
-        "z": 0
-      }
-    },
-    {
-      "id": "31976623",
-      "pmid": "31976623",
-      "title": "Bone Tissue Engineering via Carbon-Based Nanomaterials.",
-      "authors": [
-        "Peng Z",
-        "Zhao T",
-        "Zhou Y",
-        "Li S",
-        "Li J"
-      ],
-      "journal": "Advanced healthcare materials",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1002/adhm.201901495",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": 2.54,
-        "y": 0,
-        "z": 17.44
-      },
-      "rotation": {
-        "x": 0,
-        "y": 264.80121786984756,
-        "z": 0
-      }
-    },
-    {
-      "id": "31882304",
-      "pmid": "31882304",
-      "title": "Natural Medicinal Compounds in Bone Tissue Engineering.",
-      "authors": [
-        "Bose S",
-        "Sarkar N"
-      ],
-      "journal": "Trends in biotechnology",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1016/j.tibtech.2019.11.005",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": -8.44,
-        "y": 0,
-        "z": 29.79
-      },
-      "rotation": {
-        "x": 0,
-        "y": 23.749118206445303,
-        "z": 0
-      }
-    },
-    {
-      "id": "32812486",
-      "pmid": "32812486",
-      "title": "Nanomaterial-based scaffolds for bone tissue engineering and regeneration.",
-      "authors": [
-        "Ye G",
-        "Bao F",
-        "Zhang X",
-        "Song Z",
-        "Liao Y"
-      ],
-      "journal": "Nanomedicine (London, England)",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.2217/nnm-2020-0112",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": 1.09,
-        "y": 0,
-        "z": 41.19
-      },
-      "rotation": {
-        "x": 0,
-        "y": 213.62786842856906,
-        "z": 0
-      }
-    },
-    {
-      "id": "31956745",
-      "pmid": "31956745",
-      "title": "Optimizing Nanohydroxyapatite Nanocomposites for Bone Tissue Engineering.",
-      "authors": [
-        "Lowe B",
-        "Hardy JG",
-        "Walsh LJ"
-      ],
-      "journal": "ACS omega",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1021/acsomega.9b02917",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": -6.32,
-        "y": 0,
-        "z": 29.06
-      },
-      "rotation": {
-        "x": 0,
-        "y": 346.49773866524873,
-        "z": 0
-      }
-    },
-    {
-      "id": "33689142",
-      "pmid": "33689142",
-      "title": "Electropsun Polycaprolactone Fibres in Bone Tissue Engineering: A Review.",
-      "authors": [
-        "Siddiqui N",
-        "Kishori B",
-        "Rao S",
-        "Anjum M",
-        "Hemanth V"
-      ],
-      "journal": "Molecular biotechnology",
-      "year": "2021",
-      "citations": 30,
-      "doi": "10.1007/s12033-021-00311-0",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": -7.26,
-        "y": 0,
-        "z": 27.21
-      },
-      "rotation": {
-        "x": 0,
-        "y": 171.03629322149445,
-        "z": 0
-      }
-    },
-    {
-      "id": "31436374",
-      "pmid": "31436374",
-      "title": "Three-dimensional electrospun nanofibrous scaffolds for bone tissue engineering.",
-      "authors": [
-        "Lin W",
-        "Chen M",
-        "Qu T",
-        "Li J",
-        "Man Y"
-      ],
-      "journal": "Journal of biomedical materials research. Part B, Applied biomaterials",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1002/jbm.b.34479",
-      "abstract": "",
-      "category": "biomaterials",
-      "category_name": "生物材料",
-      "flower_type": "daisy",
-      "flower_color": "#6EE7B7",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": -6.14,
-        "y": 0,
-        "z": 28.62
-      },
-      "rotation": {
-        "x": 0,
-        "y": 343.453579997994,
-        "z": 0
-      }
-    },
-    {
-      "id": "33615702",
-      "pmid": "33615702",
-      "title": "Biomaterial Properties Modulating Bone Regeneration.",
-      "authors": [
-        "Zhu Y",
-        "Goh C",
-        "Shrestha A"
-      ],
-      "journal": "Macromolecular bioscience",
-      "year": "2021",
-      "citations": 249,
-      "doi": "10.1002/mabi.202000365",
+      "journal": "Cells, tissues, organs",
+      "year": "2011",
+      "citations": 495,
+      "doi": "10.1159/000322557",
       "abstract": "",
       "category": "bone_regeneration",
       "category_name": "骨再生与修复",
       "flower_type": "rose",
       "flower_color": "#FF6B6B",
       "flower_props": {
-        "petal_count": 16,
-        "diameter": 59.44933459514875,
-        "stem_height": 61,
-        "scale": 1.596
+        "petal_count": 20,
+        "diameter": 75.62148865321747,
+        "stem_height": 91,
+        "scale": 2.0
       },
       "position": {
-        "x": -27.9,
+        "x": 35.55,
         "y": 0,
-        "z": 13.4
+        "z": 0.41
       },
       "rotation": {
         "x": 0,
-        "y": 169.98080032362196,
+        "y": 141.33406689317985,
         "z": 0
       }
     },
@@ -1630,13 +194,48 @@
         "scale": 1.588
       },
       "position": {
-        "x": -26.37,
+        "x": 25.97,
         "y": 0,
-        "z": 25.95
+        "z": -7.79
       },
       "rotation": {
         "x": 0,
-        "y": 197.0126754169782,
+        "y": 205.06798517405136,
+        "z": 0
+      }
+    },
+    {
+      "id": "33615702",
+      "pmid": "33615702",
+      "title": "Biomaterial Properties Modulating Bone Regeneration.",
+      "authors": [
+        "Zhu Y",
+        "Goh C",
+        "Shrestha A"
+      ],
+      "journal": "Macromolecular bioscience",
+      "year": "2021",
+      "citations": 206,
+      "doi": "10.1002/mabi.202000365",
+      "abstract": "",
+      "category": "bone_regeneration",
+      "category_name": "骨再生与修复",
+      "flower_type": "rose",
+      "flower_color": "#FF6B6B",
+      "flower_props": {
+        "petal_count": 13,
+        "diameter": 55.881750236018306,
+        "stem_height": 55,
+        "scale": 1.424
+      },
+      "position": {
+        "x": 29.84,
+        "y": 0,
+        "z": -1.65
+      },
+      "rotation": {
+        "x": 0,
+        "y": 310.8038423612376,
         "z": 0
       }
     },
@@ -1663,13 +262,49 @@
         "scale": 1.384
       },
       "position": {
-        "x": -33.31,
+        "x": 42.34,
         "y": 0,
-        "z": 20.89
+        "z": 6.87
       },
       "rotation": {
         "x": 0,
-        "y": 202.09441965395592,
+        "y": 346.08166887271074,
+        "z": 0
+      }
+    },
+    {
+      "id": "28647885",
+      "pmid": "28647885",
+      "title": "Osteomacs and Bone Regeneration.",
+      "authors": [
+        "Batoon L",
+        "Millard SM",
+        "Raggatt LJ",
+        "Pettit AR"
+      ],
+      "journal": "Current osteoporosis reports",
+      "year": "2017",
+      "citations": 192,
+      "doi": "10.1007/s11914-017-0384-x",
+      "abstract": "",
+      "category": "bone_regeneration",
+      "category_name": "骨再生与修复",
+      "flower_type": "rose",
+      "flower_color": "#FF6B6B",
+      "flower_props": {
+        "petal_count": 12,
+        "diameter": 54.64101615137754,
+        "stem_height": 54,
+        "scale": 1.3679999999999999
+      },
+      "position": {
+        "x": 28.41,
+        "y": 0,
+        "z": 2.56
+      },
+      "rotation": {
+        "x": 0,
+        "y": 190.06694417447508,
         "z": 0
       }
     },
@@ -1700,49 +335,13 @@
         "scale": 1.3679999999999999
       },
       "position": {
-        "x": -14.53,
+        "x": 31.59,
         "y": 0,
-        "z": 6.78
+        "z": 9.35
       },
       "rotation": {
         "x": 0,
-        "y": 276.511082509538,
-        "z": 0
-      }
-    },
-    {
-      "id": "28647885",
-      "pmid": "28647885",
-      "title": "Osteomacs and Bone Regeneration.",
-      "authors": [
-        "Batoon L",
-        "Millard SM",
-        "Raggatt LJ",
-        "Pettit AR"
-      ],
-      "journal": "Current osteoporosis reports",
-      "year": "2017",
-      "citations": 192,
-      "doi": "10.1007/s11914-017-0384-x",
-      "abstract": "",
-      "category": "bone_regeneration",
-      "category_name": "骨再生与修复",
-      "flower_type": "rose",
-      "flower_color": "#FF6B6B",
-      "flower_props": {
-        "petal_count": 12,
-        "diameter": 54.64101615137754,
-        "stem_height": 54,
-        "scale": 1.3679999999999999
-      },
-      "position": {
-        "x": -19.64,
-        "y": 0,
-        "z": 0.35
-      },
-      "rotation": {
-        "x": 0,
-        "y": 147.1108077881123,
+        "y": 189.00210127806685,
         "z": 0
       }
     },
@@ -1771,50 +370,13 @@
         "scale": 1.3679999999999999
       },
       "position": {
-        "x": -20.42,
+        "x": 38.3,
         "y": 0,
-        "z": 15.24
+        "z": 12.47
       },
       "rotation": {
         "x": 0,
-        "y": 183.2149062425314,
-        "z": 0
-      }
-    },
-    {
-      "id": "34740382",
-      "pmid": "34740382",
-      "title": "Parkinson's in the bone.",
-      "authors": [
-        "Xiong L",
-        "Pan JX",
-        "Guo HH",
-        "Mei L",
-        "Xiong WC"
-      ],
-      "journal": "Cell & bioscience",
-      "year": "2021",
-      "citations": 185,
-      "doi": "10.1186/s13578-021-00702-5",
-      "abstract": "",
-      "category": "bone_regeneration",
-      "category_name": "骨再生与修复",
-      "flower_type": "rose",
-      "flower_color": "#FF6B6B",
-      "flower_props": {
-        "petal_count": 12,
-        "diameter": 54.00367627183861,
-        "stem_height": 53,
-        "scale": 1.3399999999999999
-      },
-      "position": {
-        "x": -25.68,
-        "y": 0,
-        "z": 19.3
-      },
-      "rotation": {
-        "x": 0,
-        "y": 14.946970245483747,
+        "y": 214.34297899236816,
         "z": 0
       }
     },
@@ -1843,87 +405,13 @@
         "scale": 1.2959999999999998
       },
       "position": {
-        "x": -34.21,
+        "x": 30.96,
         "y": 0,
-        "z": 19.05
+        "z": 5.43
       },
       "rotation": {
         "x": 0,
-        "y": 188.1119894776316,
-        "z": 0
-      }
-    },
-    {
-      "id": "21252473",
-      "pmid": "21252473",
-      "title": "Sox9 expression during fracture repair.",
-      "authors": [
-        "Shintaku Y",
-        "Murakami T",
-        "Yanagita T",
-        "Kawanabe N",
-        "Fukunaga T"
-      ],
-      "journal": "Cells, tissues, organs",
-      "year": "2011",
-      "citations": 148,
-      "doi": "10.1159/000322557",
-      "abstract": "",
-      "category": "bone_regeneration",
-      "category_name": "骨再生与修复",
-      "flower_type": "rose",
-      "flower_color": "#FF6B6B",
-      "flower_props": {
-        "petal_count": 9,
-        "diameter": 50.4138126514911,
-        "stem_height": 48,
-        "scale": 1.192
-      },
-      "position": {
-        "x": -16.34,
-        "y": 0,
-        "z": 21.67
-      },
-      "rotation": {
-        "x": 0,
-        "y": 153.30351923443928,
-        "z": 0
-      }
-    },
-    {
-      "id": "37108257",
-      "pmid": "37108257",
-      "title": "The Role of Low-Level Laser Therapy in Bone Healing: Systematic Review.",
-      "authors": [
-        "Berni M",
-        "Brancato AM",
-        "Torriani C",
-        "Bina V",
-        "Annunziata S"
-      ],
-      "journal": "International journal of molecular sciences",
-      "year": "2023",
-      "citations": 141,
-      "doi": "10.3390/ijms24087094",
-      "abstract": "",
-      "category": "bone_regeneration",
-      "category_name": "骨再生与修复",
-      "flower_type": "rose",
-      "flower_color": "#FF6B6B",
-      "flower_props": {
-        "petal_count": 9,
-        "diameter": 49.68585521759479,
-        "stem_height": 47,
-        "scale": 1.164
-      },
-      "position": {
-        "x": -29.41,
-        "y": 0,
-        "z": 9.12
-      },
-      "rotation": {
-        "x": 0,
-        "y": 260.9650062104372,
+        "y": 295.31024921512227,
         "z": 0
       }
     },
@@ -1954,13 +442,13 @@
         "scale": 1.036
       },
       "position": {
-        "x": -16.65,
+        "x": 41.01,
         "y": 0,
-        "z": 5.05
+        "z": -8.05
       },
       "rotation": {
         "x": 0,
-        "y": 300.5497169915052,
+        "y": 166.059149544438,
         "z": 0
       }
     },
@@ -1989,13 +477,13 @@
         "scale": 1.032
       },
       "position": {
-        "x": -28.9,
+        "x": 40.89,
         "y": 0,
-        "z": 9.46
+        "z": 9.32
       },
       "rotation": {
         "x": 0,
-        "y": 326.92081811582864,
+        "y": 272.7544981550969,
         "z": 0
       }
     },
@@ -2025,31 +513,31 @@
         "scale": 0.988
       },
       "position": {
-        "x": -24.96,
+        "x": 35.08,
         "y": 0,
-        "z": 12.86
+        "z": -0.95
       },
       "rotation": {
         "x": 0,
-        "y": 104.29042147935547,
+        "y": 253.18041648340972,
         "z": 0
       }
     },
     {
-      "id": "40799152",
-      "pmid": "40799152",
-      "title": "Research Progress on Biomaterials with Immunomodulatory Effects in Bone Regeneration.",
+      "id": "34740382",
+      "pmid": "34740382",
+      "title": "Parkinson's in the bone.",
       "authors": [
-        "Li J",
-        "Qu Y",
-        "Chu B",
-        "Wu T",
-        "Pan M"
+        "Xiong L",
+        "Pan JX",
+        "Guo HH",
+        "Mei L",
+        "Xiong WC"
       ],
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "year": "2025",
-      "citations": 64,
-      "doi": "10.1002/advs.202501209",
+      "journal": "Cell & bioscience",
+      "year": "2021",
+      "citations": 82,
+      "doi": "10.1186/s13578-021-00702-5",
       "abstract": "",
       "category": "bone_regeneration",
       "category_name": "骨再生与修复",
@@ -2057,18 +545,18 @@
       "flower_color": "#FF6B6B",
       "flower_props": {
         "petal_count": 5,
-        "diameter": 40.0,
-        "stem_height": 38,
-        "scale": 0.856
+        "diameter": 42.63846284534354,
+        "stem_height": 40,
+        "scale": 0.9279999999999999
       },
       "position": {
-        "x": -21.48,
+        "x": 29.92,
         "y": 0,
-        "z": 5.89
+        "z": 0.41
       },
       "rotation": {
         "x": 0,
-        "y": 227.8134149336601,
+        "y": 225.70904267846404,
         "z": 0
       }
     },
@@ -2085,7 +573,7 @@
       ],
       "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
       "year": "2024",
-      "citations": 42,
+      "citations": 52,
       "doi": "10.1002/advs.202309491",
       "abstract": "",
       "category": "bone_regeneration",
@@ -2094,18 +582,92 @@
       "flower_color": "#FF6B6B",
       "flower_props": {
         "petal_count": 5,
-        "diameter": 36.20185174601965,
-        "stem_height": 35,
-        "scale": 0.768
+        "diameter": 38.027756377319946,
+        "stem_height": 36,
+        "scale": 0.8079999999999999
       },
       "position": {
-        "x": -29.63,
+        "x": 32.47,
         "y": 0,
-        "z": 18.71
+        "z": -0.99
       },
       "rotation": {
         "x": 0,
-        "y": 34.132076752054495,
+        "y": 17.116062895669014,
+        "z": 0
+      }
+    },
+    {
+      "id": "40125794",
+      "pmid": "40125794",
+      "title": "Silicon Enhances Functional Mitochondrial Transfer to Improve Neurovascularization in Diabetic Bone Regeneration.",
+      "authors": [
+        "Ma YX",
+        "Lei C",
+        "Ye T",
+        "Wan QQ",
+        "Wang KY"
+      ],
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "year": "2025",
+      "citations": 52,
+      "doi": "10.1002/advs.202415459",
+      "abstract": "",
+      "category": "bone_regeneration",
+      "category_name": "骨再生与修复",
+      "flower_type": "rose",
+      "flower_color": "#FF6B6B",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 38.027756377319946,
+        "stem_height": 36,
+        "scale": 0.8079999999999999
+      },
+      "position": {
+        "x": 29.84,
+        "y": 0,
+        "z": 2.44
+      },
+      "rotation": {
+        "x": 0,
+        "y": 3.9171036378175694,
+        "z": 0
+      }
+    },
+    {
+      "id": "37108257",
+      "pmid": "37108257",
+      "title": "The Role of Low-Level Laser Therapy in Bone Healing: Systematic Review.",
+      "authors": [
+        "Berni M",
+        "Brancato AM",
+        "Torriani C",
+        "Bina V",
+        "Annunziata S"
+      ],
+      "journal": "International journal of molecular sciences",
+      "year": "2023",
+      "citations": 46,
+      "doi": "10.3390/ijms24087094",
+      "abstract": "",
+      "category": "bone_regeneration",
+      "category_name": "骨再生与修复",
+      "flower_type": "rose",
+      "flower_color": "#FF6B6B",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 36.95582495781317,
+        "stem_height": 35,
+        "scale": 0.784
+      },
+      "position": {
+        "x": 29.91,
+        "y": 0,
+        "z": 0.14
+      },
+      "rotation": {
+        "x": 0,
+        "y": 270.6910338389491,
         "z": 0
       }
     },
@@ -2133,13 +695,13 @@
         "scale": 0.748
       },
       "position": {
-        "x": -32.48,
+        "x": 32.28,
         "y": 0,
-        "z": 16.77
+        "z": -0.11
       },
       "rotation": {
         "x": 0,
-        "y": 279.13492002429143,
+        "y": 23.663577812320696,
         "z": 0
       }
     },
@@ -2169,13 +731,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": -41.12,
+        "x": 24.15,
         "y": 0,
-        "z": 10.85
+        "z": -5.12
       },
       "rotation": {
         "x": 0,
-        "y": 350.86222777400616,
+        "y": 211.29994180514757,
         "z": 0
       }
     },
@@ -2206,13 +768,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": -28.21,
+        "x": 30.23,
         "y": 0,
-        "z": 12.37
+        "z": 1.56
       },
       "rotation": {
         "x": 0,
-        "y": 342.82559060975797,
+        "y": 237.27048211268763,
         "z": 0
       }
     },
@@ -2240,31 +802,31 @@
         "scale": 0.72
       },
       "position": {
-        "x": -30.87,
+        "x": 27.14,
         "y": 0,
-        "z": 14.24
+        "z": 13.24
       },
       "rotation": {
         "x": 0,
-        "y": 264.5238971494608,
+        "y": 233.55276512365566,
         "z": 0
       }
     },
     {
-      "id": "40125794",
-      "pmid": "40125794",
-      "title": "Silicon Enhances Functional Mitochondrial Transfer to Improve Neurovascularization in Diabetic Bone Regeneration.",
+      "id": "40799152",
+      "pmid": "40799152",
+      "title": "Research Progress on Biomaterials with Immunomodulatory Effects in Bone Regeneration.",
       "authors": [
-        "Ma YX",
-        "Lei C",
-        "Ye T",
-        "Wan QQ",
-        "Wang KY"
+        "Li J",
+        "Qu Y",
+        "Chu B",
+        "Wu T",
+        "Pan M"
       ],
       "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
       "year": "2025",
       "citations": 29,
-      "doi": "10.1002/advs.202415459",
+      "doi": "10.1002/advs.202501209",
       "abstract": "",
       "category": "bone_regeneration",
       "category_name": "骨再生与修复",
@@ -2277,13 +839,13 @@
         "scale": 0.716
       },
       "position": {
-        "x": -26.01,
+        "x": 23.2,
         "y": 0,
-        "z": 21.35
+        "z": -1.77
       },
       "rotation": {
         "x": 0,
-        "y": 103.76239003838961,
+        "y": 259.39674790673365,
         "z": 0
       }
     },
@@ -2297,7 +859,7 @@
       ],
       "journal": "Journal of oral biosciences",
       "year": "2024",
-      "citations": 24,
+      "citations": 20,
       "doi": "10.1016/j.job.2024.01.011",
       "abstract": "",
       "category": "bone_regeneration",
@@ -2306,18 +868,18 @@
       "flower_color": "#FF6B6B",
       "flower_props": {
         "petal_count": 5,
-        "diameter": 32.24744871391589,
-        "stem_height": 33,
-        "scale": 0.696
+        "diameter": 31.18033988749895,
+        "stem_height": 32,
+        "scale": 0.6799999999999999
       },
       "position": {
-        "x": -26.79,
+        "x": 35.08,
         "y": 0,
-        "z": 11.84
+        "z": 0.71
       },
       "rotation": {
         "x": 0,
-        "y": 201.21550937799105,
+        "y": 61.039651504478684,
         "z": 0
       }
     },
@@ -2348,13 +910,13 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": -36.13,
+        "x": 33.47,
         "y": 0,
-        "z": 13.29
+        "z": -1.04
       },
       "rotation": {
         "x": 0,
-        "y": 165.26718500422328,
+        "y": 348.9345444955939,
         "z": 0
       }
     },
@@ -2382,13 +944,13 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": -30.08,
+        "x": 20.45,
         "y": 0,
-        "z": 22.96
+        "z": 10.82
       },
       "rotation": {
         "x": 0,
-        "y": 238.6829433505033,
+        "y": 348.9842505289571,
         "z": 0
       }
     },
@@ -2419,50 +981,13 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": -19.39,
+        "x": 29.75,
         "y": 0,
-        "z": 19.24
+        "z": 0.73
       },
       "rotation": {
         "x": 0,
-        "y": 75.30357060418311,
-        "z": 0
-      }
-    },
-    {
-      "id": "36976058",
-      "pmid": "36976058",
-      "title": "Biodegradable Cements for Bone Regeneration.",
-      "authors": [
-        "Liu D",
-        "Cui C",
-        "Chen W",
-        "Shi J",
-        "Li B"
-      ],
-      "journal": "Journal of functional biomaterials",
-      "year": "2023",
-      "citations": 20,
-      "doi": "10.3390/jfb14030134",
-      "abstract": "",
-      "category": "bone_regeneration",
-      "category_name": "骨再生与修复",
-      "flower_type": "rose",
-      "flower_color": "#FF6B6B",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 31.18033988749895,
-        "stem_height": 32,
-        "scale": 0.6799999999999999
-      },
-      "position": {
-        "x": -29.67,
-        "y": 0,
-        "z": 14.4
-      },
-      "rotation": {
-        "x": 0,
-        "y": 135.10562859034965,
+        "y": 1.297787369317529,
         "z": 0
       }
     },
@@ -2490,13 +1015,13 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": -40.32,
+        "x": 35.08,
         "y": 0,
-        "z": 10.54
+        "z": 10.02
       },
       "rotation": {
         "x": 0,
-        "y": 287.4117258663966,
+        "y": 225.67929757432574,
         "z": 0
       }
     },
@@ -2526,47 +1051,49 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": -32.59,
+        "x": 42.31,
         "y": 0,
-        "z": 2.5
+        "z": 1.81
       },
       "rotation": {
         "x": 0,
-        "y": 83.19480523664399,
+        "y": 3.616025860927947,
         "z": 0
       }
     },
     {
-      "id": "31963599",
-      "pmid": "31963599",
-      "title": "Exosomes in Bone Sarcomas: Key Players in Metastasis.",
+      "id": "30754703",
+      "pmid": "30754703",
+      "title": "Identification of Prognostic and Predictive Osteosarcoma Biomarkers.",
       "authors": [
-        "Chicón-Bosch M",
-        "Tirado OM"
+        "Zamborsky R",
+        "Kokavec M",
+        "Harsanyi S",
+        "Danisovic L"
       ],
-      "journal": "Cells",
-      "year": "2020",
-      "citations": 245,
-      "doi": "10.3390/cells9010241",
+      "journal": "Medical sciences (Basel, Switzerland)",
+      "year": "2019",
+      "citations": 469,
+      "doi": "10.3390/medsci7020028",
       "abstract": "",
       "category": "tumor",
       "category_name": "骨肿瘤",
       "flower_type": "hibiscus",
       "flower_color": "#EF4444",
       "flower_props": {
-        "petal_count": 16,
-        "diameter": 59.13118960624632,
-        "stem_height": 60,
-        "scale": 1.58
+        "petal_count": 20,
+        "diameter": 74.14101956926928,
+        "stem_height": 88,
+        "scale": 2.0
       },
       "position": {
-        "x": -26.66,
+        "x": 16.98,
         "y": 0,
-        "z": -12.59
+        "z": 29.15
       },
       "rotation": {
         "x": 0,
-        "y": 25.091761562420196,
+        "y": 49.340409933422904,
         "z": 0
       }
     },
@@ -2597,50 +1124,13 @@
         "scale": 1.3719999999999999
       },
       "position": {
-        "x": -26.62,
+        "x": 24.91,
         "y": 0,
-        "z": -13.3
+        "z": 31.43
       },
       "rotation": {
         "x": 0,
-        "y": 119.68087799941176,
-        "z": 0
-      }
-    },
-    {
-      "id": "31548420",
-      "pmid": "31548420",
-      "title": "CRIF1 as a potential target to improve the radiosensitivity of osteosarcoma.",
-      "authors": [
-        "Ran Q",
-        "Jin F",
-        "Xiang Y",
-        "Xiang L",
-        "Wang Q"
-      ],
-      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-      "year": "2019",
-      "citations": 150,
-      "doi": "10.1073/pnas.1906578116",
-      "abstract": "",
-      "category": "tumor",
-      "category_name": "骨肿瘤",
-      "flower_type": "hibiscus",
-      "flower_color": "#EF4444",
-      "flower_props": {
-        "petal_count": 10,
-        "diameter": 50.618621784789724,
-        "stem_height": 48,
-        "scale": 1.2
-      },
-      "position": {
-        "x": -13.63,
-        "y": 0,
-        "z": -13.27
-      },
-      "rotation": {
-        "x": 0,
-        "y": 283.71685563332426,
+        "y": 278.41094261193564,
         "z": 0
       }
     },
@@ -2668,13 +1158,13 @@
         "scale": 1.1560000000000001
       },
       "position": {
-        "x": -26.56,
+        "x": 19.32,
         "y": 0,
-        "z": -11.43
+        "z": 20.85
       },
       "rotation": {
         "x": 0,
-        "y": 20.092574239631258,
+        "y": 145.43473855153266,
         "z": 0
       }
     },
@@ -2705,13 +1195,50 @@
         "scale": 1.1400000000000001
       },
       "position": {
-        "x": -36.36,
+        "x": 12.41,
         "y": 0,
-        "z": -23.33
+        "z": 21.71
       },
       "rotation": {
         "x": 0,
-        "y": 304.859419829164,
+        "y": 313.8066429301494,
+        "z": 0
+      }
+    },
+    {
+      "id": "33467756",
+      "pmid": "33467756",
+      "title": "Future Directions in the Treatment of Osteosarcoma.",
+      "authors": [
+        "Smrke A",
+        "Anderson PM",
+        "Gulia A",
+        "Gennatas S",
+        "Huang PH"
+      ],
+      "journal": "Cells",
+      "year": "2021",
+      "citations": 98,
+      "doi": "10.3390/cells10010172",
+      "abstract": "",
+      "category": "tumor",
+      "category_name": "骨肿瘤",
+      "flower_type": "hibiscus",
+      "flower_color": "#EF4444",
+      "flower_props": {
+        "petal_count": 6,
+        "diameter": 44.748737341529164,
+        "stem_height": 42,
+        "scale": 0.992
+      },
+      "position": {
+        "x": 23.75,
+        "y": 0,
+        "z": 26.74
+      },
+      "rotation": {
+        "x": 0,
+        "y": 100.70883636185035,
         "z": 0
       }
     },
@@ -2740,50 +1267,13 @@
         "scale": 0.944
       },
       "position": {
-        "x": -25.25,
+        "x": 17.82,
         "y": 0,
-        "z": -12.61
+        "z": 21.52
       },
       "rotation": {
         "x": 0,
-        "y": 92.6124680826578,
-        "z": 0
-      }
-    },
-    {
-      "id": "33467756",
-      "pmid": "33467756",
-      "title": "Future Directions in the Treatment of Osteosarcoma.",
-      "authors": [
-        "Smrke A",
-        "Anderson PM",
-        "Gulia A",
-        "Gennatas S",
-        "Huang PH"
-      ],
-      "journal": "Cells",
-      "year": "2021",
-      "citations": 84,
-      "doi": "10.3390/cells10010172",
-      "abstract": "",
-      "category": "tumor",
-      "category_name": "骨肿瘤",
-      "flower_type": "hibiscus",
-      "flower_color": "#EF4444",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 42.9128784747792,
-        "stem_height": 40,
-        "scale": 0.9359999999999999
-      },
-      "position": {
-        "x": -26.23,
-        "y": 0,
-        "z": -3.8
-      },
-      "rotation": {
-        "x": 0,
-        "y": 159.02185098437022,
+        "y": 143.8531102286353,
         "z": 0
       }
     },
@@ -2812,13 +1302,13 @@
         "scale": 0.9159999999999999
       },
       "position": {
-        "x": -38.41,
+        "x": 13.32,
         "y": 0,
-        "z": -13.94
+        "z": 14.38
       },
       "rotation": {
         "x": 0,
-        "y": 256.3848921638702,
+        "y": 141.42510478558265,
         "z": 0
       }
     },
@@ -2848,13 +1338,13 @@
         "scale": 0.9079999999999999
       },
       "position": {
-        "x": -32.07,
+        "x": 21.48,
         "y": 0,
-        "z": -13.4
+        "z": 29.6
       },
       "rotation": {
         "x": 0,
-        "y": 41.808081308929104,
+        "y": 114.59503300311674,
         "z": 0
       }
     },
@@ -2883,13 +1373,81 @@
         "scale": 0.84
       },
       "position": {
-        "x": -26.19,
+        "x": 17.55,
         "y": 0,
-        "z": -11.42
+        "z": 23.54
       },
       "rotation": {
         "x": 0,
-        "y": 40.25010083170309,
+        "y": 177.92876670439438,
+        "z": 0
+      }
+    },
+    {
+      "id": "31963599",
+      "pmid": "31963599",
+      "title": "Exosomes in Bone Sarcomas: Key Players in Metastasis.",
+      "authors": [
+        "Chicón-Bosch M",
+        "Tirado OM"
+      ],
+      "journal": "Cells",
+      "year": "2020",
+      "citations": 58,
+      "doi": "10.3390/cells9010241",
+      "abstract": "",
+      "category": "tumor",
+      "category_name": "骨肿瘤",
+      "flower_type": "hibiscus",
+      "flower_color": "#EF4444",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 39.03943276465977,
+        "stem_height": 37,
+        "scale": 0.832
+      },
+      "position": {
+        "x": 11.99,
+        "y": 0,
+        "z": 29.03
+      },
+      "rotation": {
+        "x": 0,
+        "y": 109.25434647641111,
+        "z": 0
+      }
+    },
+    {
+      "id": "40264952",
+      "pmid": "40264952",
+      "title": "Editorial: Therapeutic mechanism of osteosarcoma.",
+      "authors": [
+        "Chen S",
+        "Wang Y"
+      ],
+      "journal": "Frontiers in molecular biosciences",
+      "year": "2025",
+      "citations": 54,
+      "doi": "10.3389/fmolb.2025.1597144",
+      "abstract": "",
+      "category": "tumor",
+      "category_name": "骨肿瘤",
+      "flower_type": "hibiscus",
+      "flower_color": "#EF4444",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 38.37117307087384,
+        "stem_height": 36,
+        "scale": 0.816
+      },
+      "position": {
+        "x": 22.18,
+        "y": 0,
+        "z": 21.23
+      },
+      "rotation": {
+        "x": 0,
+        "y": 330.0629236019172,
         "z": 0
       }
     },
@@ -2917,13 +1475,13 @@
         "scale": 0.8
       },
       "position": {
-        "x": -27.18,
+        "x": 13.96,
         "y": 0,
-        "z": -14.52
+        "z": 21.51
       },
       "rotation": {
         "x": 0,
-        "y": 26.683489581943213,
+        "y": 54.7655835650551,
         "z": 0
       }
     },
@@ -2950,13 +1508,13 @@
         "scale": 0.784
       },
       "position": {
-        "x": -27.67,
+        "x": 31.51,
         "y": 0,
-        "z": -14.59
+        "z": 19.97
       },
       "rotation": {
         "x": 0,
-        "y": 316.5566192928302,
+        "y": 25.10042175462739,
         "z": 0
       }
     },
@@ -2987,13 +1545,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": -25.44,
+        "x": 18.02,
         "y": 0,
-        "z": -17.23
+        "z": 26.01
       },
       "rotation": {
         "x": 0,
-        "y": 156.6969740877504,
+        "y": 25.050476996226514,
         "z": 0
       }
     },
@@ -3023,13 +1581,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": -26.72,
+        "x": 10.11,
         "y": 0,
-        "z": -13.26
+        "z": 24.36
       },
       "rotation": {
         "x": 0,
-        "y": 329.8224825928808,
+        "y": 280.14610342246357,
         "z": 0
       }
     },
@@ -3059,13 +1617,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": -24.3,
+        "x": 15.72,
         "y": 0,
-        "z": -0.95
+        "z": 25.01
       },
       "rotation": {
         "x": 0,
-        "y": 77.69037013595818,
+        "y": 269.8482494248138,
         "z": 0
       }
     },
@@ -3096,13 +1654,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": -33.49,
+        "x": 20.87,
         "y": 0,
-        "z": -13.93
+        "z": 14.45
       },
       "rotation": {
         "x": 0,
-        "y": 249.89958435395064,
+        "y": 351.77662706817205,
         "z": 0
       }
     },
@@ -3129,33 +1687,548 @@
         "scale": 0.72
       },
       "position": {
-        "x": -26.66,
+        "x": 12.45,
         "y": 0,
-        "z": -12.29
+        "z": 16.8
       },
       "rotation": {
         "x": 0,
-        "y": 226.35982247796426,
+        "y": 185.52042338939202,
         "z": 0
       }
     },
     {
-      "id": "40264952",
-      "pmid": "40264952",
-      "title": "Editorial: Therapeutic mechanism of osteosarcoma.",
+      "id": "31557368",
+      "pmid": "31557368",
+      "title": "MicroRNA-130a controls bone marrow mesenchymal stem cell differentiation towards the osteoblastic and adipogenic fate.",
       "authors": [
-        "Chen S",
-        "Wang Y"
+        "Lin Z",
+        "He H",
+        "Wang M",
+        "Liang J"
       ],
-      "journal": "Frontiers in molecular biosciences",
-      "year": "2025",
-      "citations": 22,
-      "doi": "10.3389/fmolb.2025.1597144",
+      "journal": "Cell proliferation",
+      "year": "2019",
+      "citations": 329,
+      "doi": "10.1111/cpr.12688",
       "abstract": "",
-      "category": "tumor",
-      "category_name": "骨肿瘤",
-      "flower_type": "hibiscus",
-      "flower_color": "#EF4444",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 20,
+        "diameter": 65.34589286804263,
+        "stem_height": 71,
+        "scale": 1.916
+      },
+      "position": {
+        "x": -10.59,
+        "y": 0,
+        "z": 32.97
+      },
+      "rotation": {
+        "x": 0,
+        "y": 16.87611511089958,
+        "z": 0
+      }
+    },
+    {
+      "id": "29736392",
+      "pmid": "29736392",
+      "title": "Quercetin Stimulates Bone Marrow Mesenchymal Stem Cell Differentiation through an Estrogen Receptor-Mediated Pathway.",
+      "authors": [
+        "Pang XG",
+        "Cong Y",
+        "Bao NR",
+        "Li YG",
+        "Zhao JN"
+      ],
+      "journal": "BioMed research international",
+      "year": "2018",
+      "citations": 244,
+      "doi": "10.1155/2018/4178021",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 16,
+        "diameter": 59.05124837953327,
+        "stem_height": 60,
+        "scale": 1.576
+      },
+      "position": {
+        "x": -8.33,
+        "y": 0,
+        "z": 32.49
+      },
+      "rotation": {
+        "x": 0,
+        "y": 205.98653894882182,
+        "z": 0
+      }
+    },
+    {
+      "id": "20207980",
+      "pmid": "20207980",
+      "title": "Effects of bone marrow mesenchymal stem cell transplantation on light-damaged retina.",
+      "authors": [
+        "Zhang Y",
+        "Wang W"
+      ],
+      "journal": "Investigative ophthalmology & visual science",
+      "year": "2010",
+      "citations": 190,
+      "doi": "10.1167/iovs.08-3314",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 12,
+        "diameter": 54.46012188022556,
+        "stem_height": 53,
+        "scale": 1.3599999999999999
+      },
+      "position": {
+        "x": -8.91,
+        "y": 0,
+        "z": 20.85
+      },
+      "rotation": {
+        "x": 0,
+        "y": 127.85851910771434,
+        "z": 0
+      }
+    },
+    {
+      "id": "28505619",
+      "pmid": "28505619",
+      "title": "Bone Marrow Mesenchymal Stem Cell Transplantation Increases GAP-43 Expression via ERK1/2 and PI3K/Akt Pathways in Intracerebral Hemorrhage.",
+      "authors": [
+        "Cui J",
+        "Cui C",
+        "Cui Y",
+        "Li R",
+        "Sheng H"
+      ],
+      "journal": "Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology",
+      "year": "2017",
+      "citations": 186,
+      "doi": "10.1159/000477122",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 12,
+        "diameter": 54.09545424246464,
+        "stem_height": 53,
+        "scale": 1.3439999999999999
+      },
+      "position": {
+        "x": -10.01,
+        "y": 0,
+        "z": 31.57
+      },
+      "rotation": {
+        "x": 0,
+        "y": 257.72047303818476,
+        "z": 0
+      }
+    },
+    {
+      "id": "25301495",
+      "pmid": "25301495",
+      "title": "GDNF and NT-3 induce progenitor bone mesenchymal stem cell differentiation into neurons in fetal gut culture medium.",
+      "authors": [
+        "Zhu T",
+        "Yu D",
+        "Feng J",
+        "Wu X",
+        "Xiang L"
+      ],
+      "journal": "Cellular and molecular neurobiology",
+      "year": "2015",
+      "citations": 166,
+      "doi": "10.1007/s10571-014-0120-3",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 11,
+        "diameter": 52.21024681681281,
+        "stem_height": 50,
+        "scale": 1.264
+      },
+      "position": {
+        "x": -1.03,
+        "y": 0,
+        "z": 29.58
+      },
+      "rotation": {
+        "x": 0,
+        "y": 175.5938182364035,
+        "z": 0
+      }
+    },
+    {
+      "id": "33884524",
+      "pmid": "33884524",
+      "title": "LLLI promotes BMSC proliferation through circRNA_0001052/miR-124-3p.",
+      "authors": [
+        "Liu N",
+        "Lu W",
+        "Qu X",
+        "Zhu C"
+      ],
+      "journal": "Lasers in medical science",
+      "year": "2022",
+      "citations": 161,
+      "doi": "10.1007/s10103-021-03322-0",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 10,
+        "diameter": 51.7214438511238,
+        "stem_height": 50,
+        "scale": 1.244
+      },
+      "position": {
+        "x": 6.08,
+        "y": 0,
+        "z": 34.18
+      },
+      "rotation": {
+        "x": 0,
+        "y": 295.7141250280316,
+        "z": 0
+      }
+    },
+    {
+      "id": "29329642",
+      "pmid": "29329642",
+      "title": "Mesenchymal stem cell-macrophage crosstalk and bone healing.",
+      "authors": [
+        "Pajarinen J",
+        "Lin T",
+        "Gibon E",
+        "Kohno Y",
+        "Maruyama M"
+      ],
+      "journal": "Biomaterials",
+      "year": "2019",
+      "citations": 153,
+      "doi": "10.1016/j.biomaterials.2017.12.025",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 10,
+        "diameter": 50.92329219213245,
+        "stem_height": 49,
+        "scale": 1.212
+      },
+      "position": {
+        "x": -1.62,
+        "y": 0,
+        "z": 32.29
+      },
+      "rotation": {
+        "x": 0,
+        "y": 242.51308891068268,
+        "z": 0
+      }
+    },
+    {
+      "id": "33632317",
+      "pmid": "33632317",
+      "title": "Melatonin promotes bone marrow mesenchymal stem cell osteogenic differentiation and prevents osteoporosis development through modulating circ_0003865 that sponges miR-3653-3p.",
+      "authors": [
+        "Wang X",
+        "Chen T",
+        "Deng Z",
+        "Gao W",
+        "Liang T"
+      ],
+      "journal": "Stem cell research & therapy",
+      "year": "2021",
+      "citations": 107,
+      "doi": "10.1186/s13287-021-02224-w",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 7,
+        "diameter": 45.8602010819715,
+        "stem_height": 43,
+        "scale": 1.028
+      },
+      "position": {
+        "x": -16.54,
+        "y": 0,
+        "z": 24.59
+      },
+      "rotation": {
+        "x": 0,
+        "y": 21.4559465954399,
+        "z": 0
+      }
+    },
+    {
+      "id": "25736405",
+      "pmid": "25736405",
+      "title": "Hypoxia promotes bone marrow-derived mesenchymal stem cell proliferation through apelin/APJ/autophagy pathway.",
+      "authors": [
+        "Li L",
+        "Li L",
+        "Zhang Z",
+        "Jiang Z"
+      ],
+      "journal": "Acta biochimica et biophysica Sinica",
+      "year": "2015",
+      "citations": 98,
+      "doi": "10.1093/abbs/gmv014",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 6,
+        "diameter": 44.748737341529164,
+        "stem_height": 42,
+        "scale": 0.992
+      },
+      "position": {
+        "x": -7.43,
+        "y": 0,
+        "z": 23.36
+      },
+      "rotation": {
+        "x": 0,
+        "y": 140.43038197025498,
+        "z": 0
+      }
+    },
+    {
+      "id": "29098765",
+      "pmid": "29098765",
+      "title": "Enhancing bone regeneration by combining mesenchymal stem cell sheets with β-TCP/COL-I scaffolds.",
+      "authors": [
+        "Lin J",
+        "Shao J",
+        "Juan L",
+        "Yu W",
+        "Song X"
+      ],
+      "journal": "Journal of biomedical materials research. Part B, Applied biomaterials",
+      "year": "2018",
+      "citations": 92,
+      "doi": "10.1002/jbm.b.34003",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 6,
+        "diameter": 43.9791576165636,
+        "stem_height": 41,
+        "scale": 0.968
+      },
+      "position": {
+        "x": -14.57,
+        "y": 0,
+        "z": 19.28
+      },
+      "rotation": {
+        "x": 0,
+        "y": 317.5747731392305,
+        "z": 0
+      }
+    },
+    {
+      "id": "32682951",
+      "pmid": "32682951",
+      "title": "Bone marrow mesenchymal stem cell-derived exosomal miR-206 inhibits osteosarcoma progression by targeting TRA2B.",
+      "authors": [
+        "Zhang H",
+        "Wang J",
+        "Ren T",
+        "Huang Y",
+        "Liang X"
+      ],
+      "journal": "Cancer letters",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1016/j.canlet.2020.07.008",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -7.04,
+        "y": 0,
+        "z": 27.49
+      },
+      "rotation": {
+        "x": 0,
+        "y": 170.98189743627424,
+        "z": 0
+      }
+    },
+    {
+      "id": "33741350",
+      "pmid": "33741350",
+      "title": "Bone marrow mesenchymal stem cell-derived exosomes attenuate cerebral ischemia-reperfusion injury-induced neuroinflammation and pyroptosis by modulating microglia M1/M2 phenotypes.",
+      "authors": [
+        "Liu X",
+        "Zhang M",
+        "Liu H",
+        "Zhu R",
+        "He H"
+      ],
+      "journal": "Experimental neurology",
+      "year": "2021",
+      "citations": 30,
+      "doi": "10.1016/j.expneurol.2021.113700",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -15.79,
+        "y": 0,
+        "z": 21.84
+      },
+      "rotation": {
+        "x": 0,
+        "y": 198.916748228811,
+        "z": 0
+      }
+    },
+    {
+      "id": "32962564",
+      "pmid": "32962564",
+      "title": "Bone Marrow Mesenchymal Stem Cell-Derived Small Extracellular Vesicles Promote Periodontal Regeneration.",
+      "authors": [
+        "Liu L",
+        "Guo S",
+        "Shi W",
+        "Liu Q",
+        "Huo F"
+      ],
+      "journal": "Tissue engineering. Part A",
+      "year": "2021",
+      "citations": 30,
+      "doi": "10.1089/ten.TEA.2020.0141",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -12.5,
+        "y": 0,
+        "z": 35.44
+      },
+      "rotation": {
+        "x": 0,
+        "y": 10.068081310758137,
+        "z": 0
+      }
+    },
+    {
+      "id": "25045062",
+      "pmid": "25045062",
+      "title": "Preparation and characterization of bone marrow mesenchymal stem cell-derived extracellular matrix scaffolds.",
+      "authors": [
+        "Xu Y",
+        "Xu GY",
+        "Tang C",
+        "Wei B",
+        "Pei X"
+      ],
+      "journal": "Journal of biomedical materials research. Part B, Applied biomaterials",
+      "year": "2015",
+      "citations": 26,
+      "doi": "10.1002/jbm.b.33231",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 32.74754878398196,
+        "stem_height": 33,
+        "scale": 0.704
+      },
+      "position": {
+        "x": -7.24,
+        "y": 0,
+        "z": 16.71
+      },
+      "rotation": {
+        "x": 0,
+        "y": 175.1930635251827,
+        "z": 0
+      }
+    },
+    {
+      "id": "28025714",
+      "pmid": "28025714",
+      "title": "Bone marrow mesenchymal stem cell transplantation improves radiation-induced heart injury through DNA damage repair in rat model.",
+      "authors": [
+        "Gao S",
+        "Zhao Z",
+        "Wu R",
+        "Zeng Y",
+        "Zhang Z"
+      ],
+      "journal": "Radiation and environmental biophysics",
+      "year": "2017",
+      "citations": 22,
+      "doi": "10.1007/s00411-016-0675-0",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
       "flower_props": {
         "petal_count": 5,
         "diameter": 31.726039399558573,
@@ -3163,13 +2236,799 @@
         "scale": 0.688
       },
       "position": {
-        "x": -21.13,
+        "x": 1.04,
         "y": 0,
-        "z": -0.09
+        "z": 32.47
       },
       "rotation": {
         "x": 0,
-        "y": 257.3106289450026,
+        "y": 180.06760514815,
+        "z": 0
+      }
+    },
+    {
+      "id": "36517907",
+      "pmid": "36517907",
+      "title": "circ-Iqsec1 induces bone marrow-derived mesenchymal stem cell (BMSC) osteogenic differentiation through the miR-187-3p/Satb2 signaling pathway.",
+      "authors": [
+        "Fan L",
+        "Yang K",
+        "Yu R",
+        "Hui H",
+        "Wu W"
+      ],
+      "journal": "Arthritis research & therapy",
+      "year": "2022",
+      "citations": 20,
+      "doi": "10.1186/s13075-022-02964-x",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 31.18033988749895,
+        "stem_height": 32,
+        "scale": 0.6799999999999999
+      },
+      "position": {
+        "x": -2.27,
+        "y": 0,
+        "z": 25.12
+      },
+      "rotation": {
+        "x": 0,
+        "y": 124.48053653676796,
+        "z": 0
+      }
+    },
+    {
+      "id": "19900832",
+      "pmid": "19900832",
+      "title": "BMP-6 and mesenchymal stem cell differentiation.",
+      "authors": [
+        "Vukicevic S",
+        "Grgurevic L"
+      ],
+      "journal": "Cytokine & growth factor reviews",
+      "year": "2009",
+      "citations": 20,
+      "doi": "10.1016/j.cytogfr.2009.10.020",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 31.18033988749895,
+        "stem_height": 32,
+        "scale": 0.6799999999999999
+      },
+      "position": {
+        "x": -8.67,
+        "y": 0,
+        "z": 24.36
+      },
+      "rotation": {
+        "x": 0,
+        "y": 299.99982483680856,
+        "z": 0
+      }
+    },
+    {
+      "id": "35680812",
+      "pmid": "35680812",
+      "title": "[Effect and Mechanism of Cxcr4 Gene-Modified BMSC-Derived Exosomes on Aplastic Anemia].",
+      "authors": [
+        "Kang HY",
+        "Liu J",
+        "Chen Z",
+        "Tong CQ",
+        "Ji HS"
+      ],
+      "journal": "Zhongguo shi yan xue ye xue za zhi",
+      "year": "2022",
+      "citations": 20,
+      "doi": "10.19746/j.cnki.issn.1009-2137.2022.03.026",
+      "abstract": "",
+      "category": "stem_cells",
+      "category_name": "干细胞研究",
+      "flower_type": "lotus",
+      "flower_color": "#F9A8D4",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 31.18033988749895,
+        "stem_height": 32,
+        "scale": 0.6799999999999999
+      },
+      "position": {
+        "x": -9.71,
+        "y": 0,
+        "z": 26.78
+      },
+      "rotation": {
+        "x": 0,
+        "y": 231.55810961716682,
+        "z": 0
+      }
+    },
+    {
+      "id": "34117836",
+      "pmid": "34117836",
+      "title": "Silk Biomaterials for Bone Tissue Engineering.",
+      "authors": [
+        "Ding Z",
+        "Cheng W",
+        "Mia MS",
+        "Lu Q"
+      ],
+      "journal": "Macromolecular bioscience",
+      "year": "2021",
+      "citations": 242,
+      "doi": "10.1002/mabi.202100153",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 16,
+        "diameter": 58.890872965260115,
+        "stem_height": 60,
+        "scale": 1.568
+      },
+      "position": {
+        "x": -28.61,
+        "y": 0,
+        "z": 7.47
+      },
+      "rotation": {
+        "x": 0,
+        "y": 312.7989054390044,
+        "z": 0
+      }
+    },
+    {
+      "id": "30468999",
+      "pmid": "30468999",
+      "title": "Silicate-based bioceramic scaffolds for dual-lineage regeneration of osteochondral defect.",
+      "authors": [
+        "Bunpetch V",
+        "Zhang X",
+        "Li T",
+        "Lin J",
+        "Maswikiti EP"
+      ],
+      "journal": "Biomaterials",
+      "year": "2019",
+      "citations": 167,
+      "doi": "10.1016/j.biomaterials.2018.11.025",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 11,
+        "diameter": 52.30711995830021,
+        "stem_height": 50,
+        "scale": 1.268
+      },
+      "position": {
+        "x": -20.6,
+        "y": 0,
+        "z": 13.57
+      },
+      "rotation": {
+        "x": 0,
+        "y": 351.40579208877824,
+        "z": 0
+      }
+    },
+    {
+      "id": "18094496",
+      "pmid": "18094496",
+      "title": "Bone tissue engineering.",
+      "authors": [
+        "Healy KE",
+        "Guldberg RE"
+      ],
+      "journal": "Journal of musculoskeletal & neuronal interactions",
+      "year": "2007",
+      "citations": 152,
+      "doi": "",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 10,
+        "diameter": 50.82207001484488,
+        "stem_height": 49,
+        "scale": 1.208
+      },
+      "position": {
+        "x": -36.19,
+        "y": 0,
+        "z": 19.32
+      },
+      "rotation": {
+        "x": 0,
+        "y": 140.59657262970913,
+        "z": 0
+      }
+    },
+    {
+      "id": "28725934",
+      "pmid": "28725934",
+      "title": "[Scaffold-based Bone Tissue Engineering].",
+      "authors": [
+        "Holzapfel BM",
+        "Rudert M",
+        "Hutmacher DW"
+      ],
+      "journal": "Der Orthopade",
+      "year": "2017",
+      "citations": 148,
+      "doi": "10.1007/s00132-017-3444-0",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 9,
+        "diameter": 50.4138126514911,
+        "stem_height": 48,
+        "scale": 1.192
+      },
+      "position": {
+        "x": -31.75,
+        "y": 0,
+        "z": 23.76
+      },
+      "rotation": {
+        "x": 0,
+        "y": 25.972311696947095,
+        "z": 0
+      }
+    },
+    {
+      "id": "25136553",
+      "pmid": "25136553",
+      "title": "Bone tissue engineering and regeneration.",
+      "authors": [
+        "Levi B",
+        "Péault B",
+        "James AW"
+      ],
+      "journal": "BioMed research international",
+      "year": "2014",
+      "citations": 148,
+      "doi": "10.1155/2014/137529",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 9,
+        "diameter": 50.4138126514911,
+        "stem_height": 48,
+        "scale": 1.192
+      },
+      "position": {
+        "x": -25.59,
+        "y": 0,
+        "z": 14.56
+      },
+      "rotation": {
+        "x": 0,
+        "y": 292.89370067115567,
+        "z": 0
+      }
+    },
+    {
+      "id": "29095664",
+      "pmid": "29095664",
+      "title": "Graphene based scaffolds on bone tissue engineering.",
+      "authors": [
+        "Shadjou N",
+        "Hasanzadeh M",
+        "Khalilzadeh B"
+      ],
+      "journal": "Bioengineered",
+      "year": "2018",
+      "citations": 135,
+      "doi": "10.1080/21655979.2017.1373539",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 9,
+        "diameter": 49.047375096555626,
+        "stem_height": 46,
+        "scale": 1.1400000000000001
+      },
+      "position": {
+        "x": -41.72,
+        "y": 0,
+        "z": 12.99
+      },
+      "rotation": {
+        "x": 0,
+        "y": 321.7359543253108,
+        "z": 0
+      }
+    },
+    {
+      "id": "7489417",
+      "pmid": "7489417",
+      "title": "Bone tissue engineering.",
+      "authors": [
+        "Crane GM",
+        "Ishaug SL",
+        "Mikos AG"
+      ],
+      "journal": "Nature medicine",
+      "year": "1995",
+      "citations": 101,
+      "doi": "",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 6,
+        "diameter": 45.124689052802225,
+        "stem_height": 42,
+        "scale": 1.004
+      },
+      "position": {
+        "x": -26.9,
+        "y": 0,
+        "z": 25.9
+      },
+      "rotation": {
+        "x": 0,
+        "y": 96.0065869647106,
+        "z": 0
+      }
+    },
+    {
+      "id": "25525594",
+      "pmid": "25525594",
+      "title": "Bone tissue engineering for dentistry and orthopaedics.",
+      "authors": [
+        "Xiao Y"
+      ],
+      "journal": "BioMed research international",
+      "year": "2014",
+      "citations": 82,
+      "doi": "10.1155/2014/241067",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 42.63846284534354,
+        "stem_height": 40,
+        "scale": 0.9279999999999999
+      },
+      "position": {
+        "x": -28.56,
+        "y": 0,
+        "z": 18.14
+      },
+      "rotation": {
+        "x": 0,
+        "y": 208.1849297663507,
+        "z": 0
+      }
+    },
+    {
+      "id": "26942191",
+      "pmid": "26942191",
+      "title": "Bioactive Materials for Bone Tissue Engineering.",
+      "authors": [
+        "Rau JV",
+        "Antoniac I",
+        "Cama G",
+        "Komlev VS",
+        "Ravaglioli A"
+      ],
+      "journal": "BioMed research international",
+      "year": "2016",
+      "citations": 51,
+      "doi": "10.1155/2016/3741428",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 37.85357107135712,
+        "stem_height": 36,
+        "scale": 0.8039999999999999
+      },
+      "position": {
+        "x": -15.76,
+        "y": 0,
+        "z": 22.6
+      },
+      "rotation": {
+        "x": 0,
+        "y": 5.997572468899004,
+        "z": 0
+      }
+    },
+    {
+      "id": "30157141",
+      "pmid": "30157141",
+      "title": "Chitosan as a Bone Scaffold Biomaterial.",
+      "authors": [
+        "Kozusko SD",
+        "Riccio C",
+        "Goulart M",
+        "Bumgardner J",
+        "Jing XL"
+      ],
+      "journal": "The Journal of craniofacial surgery",
+      "year": "2018",
+      "citations": 42,
+      "doi": "10.1097/SCS.0000000000004909",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 36.20185174601965,
+        "stem_height": 35,
+        "scale": 0.768
+      },
+      "position": {
+        "x": -26.95,
+        "y": 0,
+        "z": 13.3
+      },
+      "rotation": {
+        "x": 0,
+        "y": 332.9294187500523,
+        "z": 0
+      }
+    },
+    {
+      "id": "28540292",
+      "pmid": "28540292",
+      "title": "Bone Tissue Engineering: Scaffolds with Osteoinductivity for Bone Regeneration.",
+      "authors": [
+        "Liu S",
+        "Hu C",
+        "Ren Z"
+      ],
+      "journal": "BioMed research international",
+      "year": "2017",
+      "citations": 34,
+      "doi": "10.1155/2017/1038476",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 34.57737973711325,
+        "stem_height": 34,
+        "scale": 0.736
+      },
+      "position": {
+        "x": -24.07,
+        "y": 0,
+        "z": 11.73
+      },
+      "rotation": {
+        "x": 0,
+        "y": 2.676079759834722,
+        "z": 0
+      }
+    },
+    {
+      "id": "32810650",
+      "pmid": "32810650",
+      "title": "Electrical stimulation and piezoelectric biomaterials for bone tissue engineering applications.",
+      "authors": [
+        "Khare D",
+        "Basu B",
+        "Dubey AK"
+      ],
+      "journal": "Biomaterials",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1016/j.biomaterials.2020.120280",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -20.04,
+        "y": 0,
+        "z": 9.42
+      },
+      "rotation": {
+        "x": 0,
+        "y": 100.1476719793016,
+        "z": 0
+      }
+    },
+    {
+      "id": "31544576",
+      "pmid": "31544576",
+      "title": "An introduction to bone tissue engineering.",
+      "authors": [
+        "Perić Kačarević Ž",
+        "Rider P",
+        "Alkildani S",
+        "Retnasingh S",
+        "Pejakić M"
+      ],
+      "journal": "The International journal of artificial organs",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1177/0391398819876286",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -28.49,
+        "y": 0,
+        "z": 10.67
+      },
+      "rotation": {
+        "x": 0,
+        "y": 242.40383793451628,
+        "z": 0
+      }
+    },
+    {
+      "id": "31976623",
+      "pmid": "31976623",
+      "title": "Bone Tissue Engineering via Carbon-Based Nanomaterials.",
+      "authors": [
+        "Peng Z",
+        "Zhao T",
+        "Zhou Y",
+        "Li S",
+        "Li J"
+      ],
+      "journal": "Advanced healthcare materials",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1002/adhm.201901495",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -22.43,
+        "y": 0,
+        "z": 22.25
+      },
+      "rotation": {
+        "x": 0,
+        "y": 335.0490637828122,
+        "z": 0
+      }
+    },
+    {
+      "id": "31882304",
+      "pmid": "31882304",
+      "title": "Natural Medicinal Compounds in Bone Tissue Engineering.",
+      "authors": [
+        "Bose S",
+        "Sarkar N"
+      ],
+      "journal": "Trends in biotechnology",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1016/j.tibtech.2019.11.005",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -33.15,
+        "y": 0,
+        "z": 3.39
+      },
+      "rotation": {
+        "x": 0,
+        "y": 296.1170824687869,
+        "z": 0
+      }
+    },
+    {
+      "id": "32812486",
+      "pmid": "32812486",
+      "title": "Nanomaterial-based scaffolds for bone tissue engineering and regeneration.",
+      "authors": [
+        "Ye G",
+        "Bao F",
+        "Zhang X",
+        "Song Z",
+        "Liao Y"
+      ],
+      "journal": "Nanomedicine (London, England)",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.2217/nnm-2020-0112",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -36.4,
+        "y": 0,
+        "z": 21.99
+      },
+      "rotation": {
+        "x": 0,
+        "y": 93.13752413965848,
+        "z": 0
+      }
+    },
+    {
+      "id": "31956745",
+      "pmid": "31956745",
+      "title": "Optimizing Nanohydroxyapatite Nanocomposites for Bone Tissue Engineering.",
+      "authors": [
+        "Lowe B",
+        "Hardy JG",
+        "Walsh LJ"
+      ],
+      "journal": "ACS omega",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1021/acsomega.9b02917",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -27.68,
+        "y": 0,
+        "z": 19.11
+      },
+      "rotation": {
+        "x": 0,
+        "y": 4.459551751315112,
+        "z": 0
+      }
+    },
+    {
+      "id": "33689142",
+      "pmid": "33689142",
+      "title": "Electropsun Polycaprolactone Fibres in Bone Tissue Engineering: A Review.",
+      "authors": [
+        "Siddiqui N",
+        "Kishori B",
+        "Rao S",
+        "Anjum M",
+        "Hemanth V"
+      ],
+      "journal": "Molecular biotechnology",
+      "year": "2021",
+      "citations": 30,
+      "doi": "10.1007/s12033-021-00311-0",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -22.27,
+        "y": 0,
+        "z": 26.83
+      },
+      "rotation": {
+        "x": 0,
+        "y": 176.95720033113184,
+        "z": 0
+      }
+    },
+    {
+      "id": "31436374",
+      "pmid": "31436374",
+      "title": "Three-dimensional electrospun nanofibrous scaffolds for bone tissue engineering.",
+      "authors": [
+        "Lin W",
+        "Chen M",
+        "Qu T",
+        "Li J",
+        "Man Y"
+      ],
+      "journal": "Journal of biomedical materials research. Part B, Applied biomaterials",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1002/jbm.b.34479",
+      "abstract": "",
+      "category": "biomaterials",
+      "category_name": "生物材料",
+      "flower_type": "daisy",
+      "flower_color": "#6EE7B7",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -15.59,
+        "y": 0,
+        "z": 15.69
+      },
+      "rotation": {
+        "x": 0,
+        "y": 238.57497579351926,
         "z": 0
       }
     },
@@ -3199,48 +3058,84 @@
         "scale": 1.3519999999999999
       },
       "position": {
-        "x": -10.39,
+        "x": -30.41,
         "y": 0,
-        "z": -32.19
+        "z": -17.84
       },
       "rotation": {
         "x": 0,
-        "y": 189.04977571035755,
+        "y": 113.7090282956087,
         "z": 0
       }
     },
     {
-      "id": "39596206",
-      "pmid": "39596206",
-      "title": "Primary Osteoporosis Induced by Androgen and Estrogen Deficiency: The Molecular and Cellular Perspective on Pathophysiological Mechanisms and Treatments.",
+      "id": "27100117",
+      "pmid": "27100117",
+      "title": "Vitamin D, bone metabolism and fracture risk.",
       "authors": [
-        "Hsu SH",
-        "Chen LR",
-        "Chen KH"
+        "Thomas T",
+        "Briot K"
       ],
-      "journal": "International journal of molecular sciences",
-      "year": "2024",
-      "citations": 94,
-      "doi": "10.3390/ijms252212139",
+      "journal": "Geriatrie et psychologie neuropsychiatrie du vieillissement",
+      "year": "2016",
+      "citations": 179,
+      "doi": "10.1684/pnv.2016.0598",
       "abstract": "",
       "category": "bone_metabolism",
       "category_name": "骨代谢与矿化",
       "flower_type": "sunflower",
       "flower_color": "#FFD93D",
       "flower_props": {
-        "petal_count": 6,
-        "diameter": 44.23839928708165,
-        "stem_height": 41,
-        "scale": 0.976
+        "petal_count": 11,
+        "diameter": 53.44772040064913,
+        "stem_height": 52,
+        "scale": 1.3159999999999998
       },
       "position": {
-        "x": 16.45,
+        "x": -4.58,
         "y": 0,
-        "z": -30.87
+        "z": -24.45
       },
       "rotation": {
         "x": 0,
-        "y": 354.92341762018157,
+        "y": 252.5764606865714,
+        "z": 0
+      }
+    },
+    {
+      "id": "36967561",
+      "pmid": "36967561",
+      "title": "Regulating Type H Vessel Formation and Bone Metabolism via Bone-Targeting Oral Micro/Nano-Hydrogel Microspheres to Prevent Bone Loss.",
+      "authors": [
+        "Li J",
+        "Wei G",
+        "Liu G",
+        "Du Y",
+        "Zhang R"
+      ],
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "year": "2023",
+      "citations": 143,
+      "doi": "10.1002/advs.202207381",
+      "abstract": "",
+      "category": "bone_metabolism",
+      "category_name": "骨代谢与矿化",
+      "flower_type": "sunflower",
+      "flower_color": "#FFD93D",
+      "flower_props": {
+        "petal_count": 9,
+        "diameter": 49.89565185775349,
+        "stem_height": 47,
+        "scale": 1.172
+      },
+      "position": {
+        "x": 6.85,
+        "y": 0,
+        "z": -34.68
+      },
+      "rotation": {
+        "x": 0,
+        "y": 39.749070544134746,
         "z": 0
       }
     },
@@ -3271,50 +3166,13 @@
         "scale": 0.84
       },
       "position": {
-        "x": 26.42,
+        "x": -8.63,
         "y": 0,
-        "z": -35.77
+        "z": -15.99
       },
       "rotation": {
         "x": 0,
-        "y": 190.81074954137273,
-        "z": 0
-      }
-    },
-    {
-      "id": "36967561",
-      "pmid": "36967561",
-      "title": "Regulating Type H Vessel Formation and Bone Metabolism via Bone-Targeting Oral Micro/Nano-Hydrogel Microspheres to Prevent Bone Loss.",
-      "authors": [
-        "Li J",
-        "Wei G",
-        "Liu G",
-        "Du Y",
-        "Zhang R"
-      ],
-      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "year": "2023",
-      "citations": 57,
-      "doi": "10.1002/advs.202207381",
-      "abstract": "",
-      "category": "bone_metabolism",
-      "category_name": "骨代谢与矿化",
-      "flower_type": "sunflower",
-      "flower_color": "#FFD93D",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 38.874586088176876,
-        "stem_height": 37,
-        "scale": 0.828
-      },
-      "position": {
-        "x": 10.83,
-        "y": 0,
-        "z": -32.79
-      },
-      "rotation": {
-        "x": 0,
-        "y": 316.95037752725403,
+        "y": 291.97065472884054,
         "z": 0
       }
     },
@@ -3331,7 +3189,7 @@
       ],
       "journal": "Frontiers in cell and developmental biology",
       "year": "2025",
-      "citations": 47,
+      "citations": 52,
       "doi": "10.3389/fcell.2025.1670716",
       "abstract": "",
       "category": "bone_metabolism",
@@ -3340,35 +3198,36 @@
       "flower_color": "#FFD93D",
       "flower_props": {
         "petal_count": 5,
-        "diameter": 37.13913650100261,
-        "stem_height": 35,
-        "scale": 0.788
+        "diameter": 38.027756377319946,
+        "stem_height": 36,
+        "scale": 0.8079999999999999
       },
       "position": {
-        "x": 19.33,
+        "x": -3.28,
         "y": 0,
-        "z": -23.27
+        "z": -21.63
       },
       "rotation": {
         "x": 0,
-        "y": 219.99883030154064,
+        "y": 290.2284319583882,
         "z": 0
       }
     },
     {
-      "id": "32149122",
-      "pmid": "32149122",
-      "title": "RANKL/RANK/OPG Pathway: A Mechanism Involved in Exercise-Induced Bone Remodeling.",
+      "id": "35054874",
+      "pmid": "35054874",
+      "title": "Irisin and Secondary Osteoporosis in Humans.",
       "authors": [
-        "Tobeiha M",
-        "Moghadasian MH",
-        "Amin N",
-        "Jafarnejad S"
+        "Zerlotin R",
+        "Oranger A",
+        "Pignataro P",
+        "Dicarlo M",
+        "Maselli F"
       ],
-      "journal": "BioMed research international",
-      "year": "2020",
-      "citations": 30,
-      "doi": "10.1155/2020/6910312",
+      "journal": "International journal of molecular sciences",
+      "year": "2022",
+      "citations": 34,
+      "doi": "10.3390/ijms23020690",
       "abstract": "",
       "category": "bone_metabolism",
       "category_name": "骨代谢与矿化",
@@ -3376,18 +3235,18 @@
       "flower_color": "#FFD93D",
       "flower_props": {
         "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
+        "diameter": 34.57737973711325,
+        "stem_height": 34,
+        "scale": 0.736
       },
       "position": {
-        "x": 25.58,
+        "x": 1.23,
         "y": 0,
-        "z": -20.58
+        "z": -20.39
       },
       "rotation": {
         "x": 0,
-        "y": 358.24348269589115,
+        "y": 238.6875598902243,
         "z": 0
       }
     },
@@ -3417,13 +3276,49 @@
         "scale": 0.72
       },
       "position": {
-        "x": 22.89,
+        "x": -12.71,
         "y": 0,
-        "z": -13.45
+        "z": -38.06
       },
       "rotation": {
         "x": 0,
-        "y": 154.30441802543635,
+        "y": 207.18498172515336,
+        "z": 0
+      }
+    },
+    {
+      "id": "32149122",
+      "pmid": "32149122",
+      "title": "RANKL/RANK/OPG Pathway: A Mechanism Involved in Exercise-Induced Bone Remodeling.",
+      "authors": [
+        "Tobeiha M",
+        "Moghadasian MH",
+        "Amin N",
+        "Jafarnejad S"
+      ],
+      "journal": "BioMed research international",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1155/2020/6910312",
+      "abstract": "",
+      "category": "bone_metabolism",
+      "category_name": "骨代谢与矿化",
+      "flower_type": "sunflower",
+      "flower_color": "#FFD93D",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": -1.92,
+        "y": 0,
+        "z": -41.07
+      },
+      "rotation": {
+        "x": 0,
+        "y": 206.86261494166294,
         "z": 0
       }
     },
@@ -3454,13 +3349,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": 16.19,
+        "x": -12.5,
         "y": 0,
-        "z": -23.35
+        "z": -24.95
       },
       "rotation": {
         "x": 0,
-        "y": 298.2928697662481,
+        "y": 290.28353632800554,
         "z": 0
       }
     },
@@ -3491,13 +3386,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": 27.58,
+        "x": -6.42,
         "y": 0,
-        "z": -23.19
+        "z": -14.68
       },
       "rotation": {
         "x": 0,
-        "y": 219.9548115650108,
+        "y": 229.56884485973444,
         "z": 0
       }
     },
@@ -3528,49 +3423,13 @@
         "scale": 0.72
       },
       "position": {
-        "x": 13.48,
+        "x": -3.7,
         "y": 0,
-        "z": -21.65
+        "z": -39.27
       },
       "rotation": {
         "x": 0,
-        "y": 267.45795654413126,
-        "z": 0
-      }
-    },
-    {
-      "id": "34143911",
-      "pmid": "34143911",
-      "title": "Gut microbiota and bone metabolism.",
-      "authors": [
-        "Lu L",
-        "Chen X",
-        "Liu Y",
-        "Yu X"
-      ],
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-      "year": "2021",
-      "citations": 30,
-      "doi": "10.1096/fj.202100451R",
-      "abstract": "",
-      "category": "bone_metabolism",
-      "category_name": "骨代谢与矿化",
-      "flower_type": "sunflower",
-      "flower_color": "#FFD93D",
-      "flower_props": {
-        "petal_count": 5,
-        "diameter": 33.693063937629155,
-        "stem_height": 33,
-        "scale": 0.72
-      },
-      "position": {
-        "x": 26.23,
-        "y": 0,
-        "z": -25.92
-      },
-      "rotation": {
-        "x": 0,
-        "y": 295.46825787076847,
+        "y": 266.04289125118436,
         "z": 0
       }
     },
@@ -3601,13 +3460,13 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": 12.62,
+        "x": -7.36,
         "y": 0,
-        "z": -29.03
+        "z": -28.56
       },
       "rotation": {
         "x": 0,
-        "y": 274.67019386800365,
+        "y": 42.68799231642011,
         "z": 0
       }
     },
@@ -3634,13 +3493,13 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": 16.88,
+        "x": -5.91,
         "y": 0,
-        "z": -21.59
+        "z": -26.64
       },
       "rotation": {
         "x": 0,
-        "y": 332.96844845485583,
+        "y": 170.65192676757434,
         "z": 0
       }
     },
@@ -3671,13 +3530,13 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": 24.03,
+        "x": -6.03,
         "y": 0,
-        "z": -14.03
+        "z": -28.98
       },
       "rotation": {
         "x": 0,
-        "y": 117.63801784639521,
+        "y": 112.53043038164097,
         "z": 0
       }
     },
@@ -3706,13 +3565,155 @@
         "scale": 0.6799999999999999
       },
       "position": {
-        "x": 17.05,
+        "x": -0.27,
         "y": 0,
-        "z": -24.05
+        "z": -21.62
       },
       "rotation": {
         "x": 0,
-        "y": 81.10544375809287,
+        "y": 16.947378077156774,
+        "z": 0
+      }
+    },
+    {
+      "id": "30335899",
+      "pmid": "30335899",
+      "title": "Effects of inflammatory cytokines on bone/cartilage repair.",
+      "authors": [
+        "Zhang T",
+        "Yao Y"
+      ],
+      "journal": "Journal of cellular biochemistry",
+      "year": "2019",
+      "citations": 177,
+      "doi": "10.1002/jcb.27953",
+      "abstract": "",
+      "category": "cartilage",
+      "category_name": "关节软骨研究",
+      "flower_type": "tulip",
+      "flower_color": "#C084FC",
+      "flower_props": {
+        "petal_count": 11,
+        "diameter": 53.26033673912518,
+        "stem_height": 52,
+        "scale": 1.3079999999999998
+      },
+      "position": {
+        "x": 12.83,
+        "y": 0,
+        "z": -25.45
+      },
+      "rotation": {
+        "x": 0,
+        "y": 221.71192784108575,
+        "z": 0
+      }
+    },
+    {
+      "id": "32650828",
+      "pmid": "32650828",
+      "title": "Bone marrow mesenchymal stem cell-derived exosomes protect cartilage damage and relieve knee osteoarthritis pain in a rat model of osteoarthritis.",
+      "authors": [
+        "He L",
+        "He T",
+        "Xing J",
+        "Zhou Q",
+        "Fan L"
+      ],
+      "journal": "Stem cell research & therapy",
+      "year": "2020",
+      "citations": 157,
+      "doi": "10.1186/s13287-020-01781-w",
+      "abstract": "",
+      "category": "cartilage",
+      "category_name": "关节软骨研究",
+      "flower_type": "tulip",
+      "flower_color": "#C084FC",
+      "flower_props": {
+        "petal_count": 10,
+        "diameter": 51.324910215354166,
+        "stem_height": 49,
+        "scale": 1.228
+      },
+      "position": {
+        "x": 17.16,
+        "y": 0,
+        "z": -24.1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 157.57671352466033,
+        "z": 0
+      }
+    },
+    {
+      "id": "30949840",
+      "pmid": "30949840",
+      "title": "A Second Career for Chondrocytes-Transformation into Osteoblasts.",
+      "authors": [
+        "Wolff LI",
+        "Hartmann C"
+      ],
+      "journal": "Current osteoporosis reports",
+      "year": "2019",
+      "citations": 69,
+      "doi": "10.1007/s11914-019-00511-3",
+      "abstract": "",
+      "category": "cartilage",
+      "category_name": "关节软骨研究",
+      "flower_type": "tulip",
+      "flower_color": "#C084FC",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 40.76655965729519,
+        "stem_height": 38,
+        "scale": 0.876
+      },
+      "position": {
+        "x": 26.35,
+        "y": 0,
+        "z": -27.24
+      },
+      "rotation": {
+        "x": 0,
+        "y": 167.88599826383538,
+        "z": 0
+      }
+    },
+    {
+      "id": "32693649",
+      "pmid": "32693649",
+      "title": "MicroRNA-29b Promotes Subchondral Bone Loss in TMJ Osteoarthritis.",
+      "authors": [
+        "Sun JL",
+        "Yan JF",
+        "Yu SB",
+        "Zhao J",
+        "Lin QQ"
+      ],
+      "journal": "Journal of dental research",
+      "year": "2020",
+      "citations": 30,
+      "doi": "10.1177/0022034520937617",
+      "abstract": "",
+      "category": "cartilage",
+      "category_name": "关节软骨研究",
+      "flower_type": "tulip",
+      "flower_color": "#C084FC",
+      "flower_props": {
+        "petal_count": 5,
+        "diameter": 33.693063937629155,
+        "stem_height": 33,
+        "scale": 0.72
+      },
+      "position": {
+        "x": 10.87,
+        "y": 0,
+        "z": -23.55
+      },
+      "rotation": {
+        "x": 0,
+        "y": 162.95921812675326,
         "z": 0
       }
     }
